@@ -8,16 +8,16 @@
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var m = function (k) { return I18N.msg(k); };
   var estado = {
-    status: null, config: null, vitrine: null, novidades: null, wiki: null, vivo: null,
+    status: null, config: null, vitrine: null, novidades: null, wiki: null, vivo: null, eventosSemana: null,
     precoPago: 0, recusas: 0, classe: 'cavaleiro', acesa: false,
     categoriaVitrine: 'destaques', modalCardId: null
   };
 
   var CAT_VITRINE = {
-    destaques: ['capital-aurora', 'capital-nocturna', 'reputacao-e-portoes', 'juramento', 'gruta-das-raizes', 'horta'],
+    destaques: ['combate', 'crisol', 'capital-aurora', 'capital-nocturna', 'gruta-das-raizes', 'subterraneo'],
     reinos: ['juramento', 'capital-aurora', 'capital-nocturna', 'reputacao-e-portoes', 'guildas'],
-    inicio: ['combate', 'guardiao-de-ossos', 'coleta', 'horta', 'constelacoes'],
-    masmorras: ['areas-de-caca', 'chefoes', 'gruta-das-raizes', 'instancias', 'guardiao-da-gruta', 'provacoes', 'subterraneo', 'guardiao-do-lago'],
+    inicio: ['combate', 'guardiao-de-ossos', 'coleta', 'horta', 'constelacoes', 'rotina-e-diarias'],
+    masmorras: ['areas-de-caca', 'crisol', 'chefoes', 'gruta-das-raizes', 'instancias', 'guardiao-da-gruta', 'expedicao-eco-raso', 'armas-unicas-e-estilhacos', 'provacoes', 'subterraneo', 'guardiao-do-lago'],
     social: ['mercado', 'amigos-e-sussurro', 'duelo', 'reviver-em-grupo', 'guildas', 'horta', 'coleta']
   };
 
@@ -35,15 +35,55 @@
     return e;
   }
 
-  /* ---------- Aviso de desenvolvimento (fechável na sessão) ---------- */
+  /* ---------- Faixa superior minimizável para 1 linha com carrossel suave (compartilhado com wiki.html) ---------- */
   function iniciarAvisoDev() {
-    var box = $('#aviso-dev'), btn = $('#btn-fechar-dev');
-    if (!box || !btn) return;
-    try { if (sessionStorage.getItem('devBannerClosed') === '1') box.hidden = true; } catch (e) {}
-    btn.addEventListener('click', function () {
-      box.hidden = true;
-      try { sessionStorage.setItem('devBannerClosed', '1'); } catch (e) {}
+    var box = $('#aviso-dev'), btn = $('#btn-fechar-dev'), corpo = $('#aviso-dev-corpo'), trilha = $('#aviso-dev-trilha');
+    if (!box || !btn || !corpo || !trilha) return;
+    var mobile = window.matchMedia('(max-width: 640px)');
+
+    function atualizarCarrossel() {
+      var clone = $('.aviso-dev-clone', trilha);
+      if (clone) clone.remove();
+      box.classList.remove('com-carrossel');
+      if (!box.classList.contains('minimizado') || reduzido) return;
+      var item = $('.aviso-dev-item', trilha);
+      if (!item) return;
+      if (item.scrollWidth > corpo.clientWidth + 6) {
+        var dup = item.cloneNode(true);
+        dup.classList.add('aviso-dev-clone');
+        dup.setAttribute('aria-hidden', 'true');
+        $$('a', dup).forEach(function (a) { a.tabIndex = -1; });
+        trilha.appendChild(dup);
+        box.classList.add('com-carrossel');
+      }
+    }
+
+    function aplicar(min, salvar) {
+      box.classList.toggle('minimizado', min);
+      btn.setAttribute('aria-expanded', String(!min));
+      btn.textContent = min ? '▾' : '▴';
+      var chave = min ? 'dev.expand' : 'dev.min';
+      var label = I18N.lang === 'en' ? I18N.enText(chave) : (min ? 'Expandir aviso' : 'Minimizar aviso');
+      btn.setAttribute('aria-label', label);
+      if (salvar) { try { sessionStorage.setItem('devBannerMin', min ? '1' : '0'); } catch (e) {} }
+      requestAnimationFrame(atualizarCarrossel);
+    }
+
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      aplicar(!box.classList.contains('minimizado'), true);
     });
+    corpo.addEventListener('click', function (e) {
+      if (!box.classList.contains('minimizado')) return;
+      if (e.target && e.target.closest && e.target.closest('a')) return;
+      aplicar(false, true);
+    });
+
+    var salvo = null;
+    try { salvo = sessionStorage.getItem('devBannerMin'); } catch (e) {}
+    aplicar(salvo !== null ? salvo === '1' : mobile.matches, false);
+    window.addEventListener('resize', atualizarCarrossel, { passive: true });
+    I18N.onChange(function () { aplicar(box.classList.contains('minimizado'), false); });
   }
 
   /* ---------- Tema Luz / Sombra ---------- */
@@ -172,6 +212,8 @@
     $('#classe-passiva').textContent = d[4];
     $('#classe-subs').textContent = d[5] ? (m('subsPrefix') + d[5]) : '';
     $('#classe-ico').setAttribute('href', '#ico-' + estado.classe);
+    var painel = $('#classe-painel');
+    if (painel) painel.setAttribute('data-classe', estado.classe);
   }
   function iniciarClasses() {
     abas($('.classes-abas'), function (b) { estado.classe = b.getAttribute('data-classe'); desenharClasse(); });
@@ -413,7 +455,8 @@
         a.href = info.url; a.removeAttribute('aria-disabled'); a.textContent = m('download') + (info.versao ? ' ' + info.versao : '');
         a.setAttribute('download', '');
         var quando = info.data ? dataCurta(info.data) : '';
-        meta.textContent = base + (info.tamanho ? ' · ' + info.tamanho : '') + (quando ? ' · ' + m('released') + quando : '');
+        var tam = info.tamanho ? ('~' + String(info.tamanho).replace(/^[~\s]+/, '')) : '';
+        meta.textContent = base + (tam ? ' · ' + tam : '') + (quando ? ' · ' + m('released') + quando : '');
       } else {
         a.href = '#contato'; a.setAttribute('aria-disabled', 'true'); a.removeAttribute('download');
         a.textContent = emailValido(email) ? m('ask') : m('soon');
@@ -435,13 +478,16 @@
       caixa.hidden = !contaUrl;
       if (contaUrl) link.href = contaUrl;
     });
-    if (c.contato && c.contato.discord) {
-      var p = $('.contato-discord');
-      p.textContent = '';
-      var link = document.createElement('a');
-      link.href = c.contato.discord; link.rel = 'noopener'; link.textContent = 'Discord';
-      p.appendChild(link);
-    }
+    var discordUrl = c.contato && typeof c.contato.discord === 'string' && /^https:\/\//.test(c.contato.discord)
+      ? c.contato.discord.trim() : '';
+    $$('[data-discord-cta]').forEach(function (a) {
+      a.hidden = !discordUrl;
+      if (discordUrl) a.href = discordUrl;
+    });
+    var dlCom = $('#dl-comunidade');
+    if (dlCom) dlCom.hidden = !discordUrl;
+    var pDisc = $('.contato-discord');
+    if (pDisc) pDisc.hidden = !!discordUrl;
   }
   function iniciarConfig() {
     var meu = sistema();
@@ -970,6 +1016,143 @@
     // Oculta temporariamente enquanto a nova Wiki estruturada está em preparação.
   }
 
+  /* ---------- Esta semana no mundo (site/data/eventos-semana.json) ---------- */
+  function desenharEventosSemana() {
+    var box = $('#semana-mundo'), grade = $('#semana-grade');
+    if (!box || !grade) return;
+    var itens = estado.eventosSemana && Array.isArray(estado.eventosSemana.itens) ? estado.eventosSemana.itens : [];
+    grade.textContent = '';
+    if (!itens.length) { box.hidden = true; return; }
+    var en = I18N.lang === 'en';
+    itens.forEach(function (it) {
+      var card = el('article', 'semana-card');
+      var tag = en ? (it.tagEn || it.tagPt) : (it.tagPt || it.tagEn);
+      if (tag) card.appendChild(el('span', 'semana-tag', tag));
+      card.appendChild(el('h4', null, en ? (it.tituloEn || it.tituloPt) : (it.tituloPt || it.tituloEn)));
+      card.appendChild(el('p', null, en ? (it.textoEn || it.textoPt) : (it.textoPt || it.textoEn)));
+      var href = typeof it.link === 'string' && (/^#[a-zA-Z0-9_-]+$/.test(it.link) || /^https:\/\//.test(it.link)) ? it.link : '';
+      var lbl = en ? (it.linkLabelEn || it.linkLabelPt) : (it.linkLabelPt || it.linkLabelEn);
+      if (href && lbl) {
+        var a = el('a', 'semana-link', lbl);
+        a.href = href;
+        if (/^https:\/\//.test(href)) { a.target = '_blank'; a.rel = 'noopener'; }
+        card.appendChild(a);
+      }
+      grade.appendChild(card);
+    });
+    box.hidden = false;
+  }
+  function iniciarEventosSemana() {
+    if (!$('#semana-mundo')) return;
+    I18N.onChange(desenharEventosSemana);
+    carregarJson('data/eventos-semana.json').then(
+      function (d) { estado.eventosSemana = d; desenharEventosSemana(); },
+      function () { estado.eventosSemana = null; desenharEventosSemana(); }
+    );
+  }
+
+  /* ---------- Brasas cinematográficas no Hero (pausa fora da tela e respeita reduced-motion) ---------- */
+  function iniciarBrasas() {
+    var canvas = $('#hero-brasas'), hero = $('#inicio');
+    if (!canvas || !hero || reduzido) return;
+    var ctx = canvas.getContext && canvas.getContext('2d');
+    if (!ctx) return;
+
+    var w = 0, h = 0, dpr = 1, particulas = [], ativo = true, raf = 0;
+    function criarParticula(inicioAleatorio) {
+      var mobile = w < 760;
+      var roxa = Math.random() < 0.24;
+      // Brasas quentes sobem mais do lado do braseiro (direita/centro-direita); motes roxos mais dispersos
+      var xBase = roxa ? (w * (0.25 + Math.random() * 0.72)) : (w * (mobile ? (0.18 + Math.random() * 0.78) : (0.48 + Math.random() * 0.48)));
+      return {
+        x: xBase,
+        y: inicioAleatorio ? Math.random() * h : h + 10 + Math.random() * 60,
+        vx: (Math.random() - 0.5) * 0.32,
+        vy: -(0.35 + Math.random() * 0.85),
+        r: (roxa ? 1.4 : 1.1) + Math.random() * (mobile ? 1.8 : 2.3),
+        vida: inicioAleatorio ? Math.random() : 0,
+        velVida: 0.0022 + Math.random() * 0.0034,
+        fase: Math.random() * Math.PI * 2,
+        roxa: roxa
+      };
+    }
+    function ajustar() {
+      var rect = hero.getBoundingClientRect();
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = Math.max(1, Math.round(rect.width));
+      h = Math.max(1, Math.round(rect.height));
+      canvas.width = Math.round(w * dpr);
+      canvas.height = Math.round(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var alvo = w < 760 ? 16 : 34;
+      while (particulas.length < alvo) particulas.push(criarParticula(true));
+      if (particulas.length > alvo) particulas.length = alvo;
+    }
+    function quadro() {
+      if (!ativo || document.hidden) { raf = 0; return; }
+      ctx.clearRect(0, 0, w, h);
+      for (var i = 0; i < particulas.length; i++) {
+        var p = particulas[i];
+        p.vida += p.velVida;
+        p.fase += 0.035;
+        p.x += p.vx + Math.sin(p.fase) * 0.28;
+        p.y += p.vy;
+        if (p.vida >= 1 || p.y < -20) {
+          particulas[i] = criarParticula(false);
+          continue;
+        }
+        var alpha = Math.sin(p.vida * Math.PI) * (p.roxa ? 0.52 : 0.78);
+        if (alpha <= 0.02) continue;
+        var raio = p.r * (0.7 + 0.35 * Math.sin(p.fase * 1.6));
+        var grad = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, raio * 3.2);
+        if (p.roxa) {
+          grad.addColorStop(0, 'rgba(222, 198, 255,' + alpha.toFixed(3) + ')');
+          grad.addColorStop(0.45, 'rgba(155, 107, 255,' + (alpha * 0.45).toFixed(3) + ')');
+          grad.addColorStop(1, 'rgba(155, 107, 255, 0)');
+        } else {
+          grad.addColorStop(0, 'rgba(255, 240, 195,' + alpha.toFixed(3) + ')');
+          grad.addColorStop(0.4, 'rgba(240, 162, 68,' + (alpha * 0.55).toFixed(3) + ')');
+          grad.addColorStop(1, 'rgba(201, 110, 32, 0)');
+        }
+        ctx.fillStyle = grad;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, raio * 3.2, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      raf = requestAnimationFrame(quadro);
+    }
+    function ligar() { if (ativo && !document.hidden && !raf) raf = requestAnimationFrame(quadro); }
+
+    ajustar();
+    window.addEventListener('resize', ajustar, { passive: true });
+    document.addEventListener('visibilitychange', ligar);
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        ativo = !!(es[0] && es[0].isIntersecting);
+        if (ativo) ligar();
+      }, { threshold: 0.05 }).observe(hero);
+    }
+    ligar();
+  }
+
+  /* ---------- Revelação suave ao rolar ---------- */
+  function iniciarRevelar() {
+    var alvos = $$('.pilar-card, .jornada-classes, .classes, .mundo-bloco, .download, .dl-comunidade');
+    if (!alvos.length || reduzido || !('IntersectionObserver' in window)) return;
+    alvos.forEach(function (n, idx) {
+      n.classList.add('revelar');
+      n.style.setProperty('--atraso', ((idx % 3) * 70) + 'ms');
+    });
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        e.target.classList.add('visivel');
+        io.unobserve(e.target);
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    alvos.forEach(function (n) { io.observe(n); });
+  }
+
   /* ---------- Início ---------- */
   I18N.init();
   iniciarAvisoDev();
@@ -984,6 +1167,9 @@
   iniciarVideo();
   iniciarStatus();
   iniciarConfig();
+  iniciarEventosSemana();
+  iniciarBrasas();
+  iniciarRevelar();
   iniciarVitrine();
   iniciarModalGuia();
   iniciarWiki();

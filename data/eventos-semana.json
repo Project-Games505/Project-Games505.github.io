@@ -1,0 +1,38 @@
+{
+  "atualizadoEm": "2026-12-01",
+  "itens": [
+    {
+      "tagPt": "Novo no ar · v23",
+      "tagEn": "Live now · v23",
+      "tituloPt": "Novo portal sombrio e Seleção 3D de Heróis",
+      "tituloEn": "New dark portal and 3D Hero Selection",
+      "textoPt": "Gire seu herói em 360° sob a luz de braseiro e luar com a arma real equipada antes de entrar na Vila do Poço.",
+      "textoEn": "Rotate your hero 360° under brazier and moonlight with their equipped weapon before stepping into the Village of the Well.",
+      "link": "#baixar",
+      "linkLabelPt": "Baixar a versão atual →",
+      "linkLabelEn": "Download latest build →"
+    },
+    {
+      "tagPt": "Combate vivo",
+      "tagEn": "Living combat",
+      "tituloPt": "Par de armas, combos táticos e IA de bando",
+      "tituloEn": "Dual wielding, tactical combos and pack AI",
+      "textoPt": "Empunhe duas adagas ou espadas em golpe alternado, encadeie marcas da sua classe e enfrente bandos que cercam, chamam reforço e recuam.",
+      "textoEn": "Wield twin daggers or swords with alternating swings, trigger class marks and face packs that flank, call reinforcements and reposition.",
+      "link": "#jogo",
+      "linkLabelPt": "Ver estilos de luta →",
+      "linkLabelEn": "See fighting styles →"
+    },
+    {
+      "tagPt": "Eventos da Vila",
+      "tagEn": "Village events",
+      "tituloPt": "Ronda da Sentinela, Caravana e Crisol",
+      "tituloEn": "Sentinel Patrol, Caravan and Crucible",
+      "textoPt": "Feras de elite rondam a cerca da vila a cada 20 min, a Caravana traz peças mágicas na estrada e o Crisol testa sua resistência em ondas.",
+      "textoEn": "Elite beasts prowl the village fence every 20 min, the Caravan brings magic gear along the road and the Crucible tests your endurance in waves.",
+      "link": "#vitrine",
+      "linkLabelPt": "Abrir Guia do Mundo →",
+      "linkLabelEn": "Open World Guide →"
+    }
+  ]
+}

@@ -1,76 +1,127 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-modo="sombra">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Excluir conta — MMORPG 3D</title>
 <meta name="description" content="Como excluir a sua conta do MMORPG 3D, pelo jogo ou pela web, e o que é apagado.">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<style>
-  :root { --fundo: #0d0c14; --texto: #e9e2d0; --suave: #b9b09a; --destaque: #c7a6ff; --link: #f0cf8a; --linha: #e9e2d033; }
-  body { margin: 0 auto; max-width: 46rem; padding: 24px 16px 64px; background: var(--fundo); color: var(--texto);
-         font: 1.05rem/1.65 Georgia, serif; }
-  h1 { color: var(--destaque); letter-spacing: .03em; margin-bottom: .2em; }
-  h2 { margin-top: 2em; font-size: 1.2rem; }
-  a { color: var(--link); }
-  .sub { color: var(--suave); margin-top: 0; }
-  .caixa { border: 1px solid var(--linha); border-radius: 8px; padding: .8em 1.1em; }
-  .botao { display: inline-block; padding: .6em 1.1em; border-radius: 6px; background: #b91c1c; color: #fff;
-           text-decoration: none; font-weight: 700; }
-  [hidden] { display: none !important; }
-  footer { margin-top: 3em; color: var(--suave); font-size: .9rem; }
-</style>
+<meta name="theme-color" content="#14121c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Alegreya:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=20261201c">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('tema');
+      if (t === 'luz' || t === 'sombra') document.documentElement.dataset.modo = t;
+    } catch (e) {}
+  })();
+</script>
 </head>
-<body>
-<main>
-  <h1>Excluir a sua conta</h1>
-  <p class="sub">MMORPG 3D · Project-Games505</p>
+<body class="legal-page">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-  <p>Você pode pedir a exclusão da sua conta a qualquer momento, sem custo. Há dois caminhos, com o mesmo resultado.</p>
+<div class="topo-wrap">
+  <header class="topo">
+    <a class="marca" href="index.html" aria-label="Voltar para o site">
+      <svg class="marca-icone" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M21 22.5A9 9 0 0 1 13.5 7a9 9 0 1 0 7.5 15.5z" fill="currentColor"/></svg>
+      <span>MMORPG <b>3D</b> · <em class="wiki-marca-tag">Conta</em></span>
+    </a>
+    <div class="controles">
+      <a class="btn-icone wiki-voltar" href="index.html">← Site</a>
+      <button class="btn-icone" id="btn-tema" type="button" aria-pressed="true" aria-label="Alternar Luz e Sombra">
+        <svg class="ico-sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+        <svg class="ico-lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+        <span class="btn-tema-txt" id="tema-txt">Luz</span>
+      </button>
+    </div>
+  </header>
+</div>
 
-  <h2>1. Pelo jogo</h2>
-  <ol>
-    <li>Abra o jogo e entre com a sua conta (<b>Jogar conectado</b>).</li>
-    <li>Toque em <b>Configurações</b> e, na parte <b>Conta</b>, em <b>Excluir conta</b>.</li>
-    <li>Digite <b>EXCLUIR</b> (ou o nome do seu herói) e a sua senha, e confirme.</li>
-  </ol>
+<main id="conteudo" class="secao">
+  <div class="caixa estreita">
+    <p class="capitulo-num">Conta &amp; Privacidade</p>
+    <h1>Excluir a sua conta</h1>
+    <p class="lead">Você pode pedir a exclusão da sua conta do MMORPG 3D a qualquer momento, sem custo. Há dois caminhos, com o mesmo resultado.</p>
 
-  <h2>2. Pela web, sem o jogo instalado</h2>
-  <div class="caixa">
-    <p id="com-formulario" hidden><a class="botao" id="link-formulario" href="#" rel="noopener">Abrir o formulário de exclusão</a><br>
-      Ele pede o mesmo login e a mesma senha do jogo. A senha só é conferida, não fica guardada.</p>
-    <p id="sem-formulario">Escreva para <a id="email-contato" href="mailto:privacidade@projectgames505.example">privacidade@projectgames505.example</a>
-      a partir do e-mail cadastrado na conta, dizendo o seu login. Respondemos em até 15 dias.</p>
-  </div>
+    <section class="wiki-card legal-bloco">
+      <h2>1. Pelo jogo</h2>
+      <ol>
+        <li>Abra o jogo e entre com a sua conta (<b>Jogar conectado</b>).</li>
+        <li>Toque em <b>Configurações</b> e, na parte <b>Conta</b>, em <b>Excluir conta</b>.</li>
+        <li>Digite <b>EXCLUIR</b> (ou o nome do seu herói) e a sua senha, e confirme.</li>
+      </ol>
+    </section>
 
-  <h2>O que acontece depois do pedido</h2>
-  <ul>
-    <li><b>Na hora:</b> todos os aparelhos saem da conta; seus heróis somem do ranking e não entram mais no mundo.</li>
-    <li><b>14 dias para desistir:</b> entrar no jogo com a sua senha antes da data informada cancela o pedido.</li>
-    <li><b>Depois do prazo, apagamos de vez:</b> heróis, progresso, itens, lista de amigos e de bloqueados, sessões,
-      e-mail, login e senha.</li>
-    <li><b>O que fica, sem identificar você:</b> registros que a lei manda guardar (por exemplo, punições de moderação
-      e comprovantes de compra, se existirem) ficam ligados só a um código interno, sem e-mail, login nem nome de herói.
-      O diagnóstico anônimo do jogo nunca teve dado seu. Os registros técnicos do servidor somem sozinhos em até 14 dias.</li>
-  </ul>
+    <section class="wiki-card legal-bloco">
+      <h2>2. Pela web, sem o jogo instalado</h2>
+      <p id="com-formulario" hidden>
+        <a class="btn legal-btn-perigo" id="link-formulario" href="#" rel="noopener">Abrir o formulário de exclusão</a><br>
+        Ele pede o mesmo login e a mesma senha do jogo. A senha só é conferida, não fica guardada.
+      </p>
+      <p id="sem-formulario">Escreva para <a id="email-contato" href="mailto:privacidade@projectgames505.example">privacidade@projectgames505.example</a>
+        a partir do e-mail cadastrado na conta, dizendo o seu login. Respondemos em até 15 dias.</p>
+    </section>
 
-  <h2 lang="en">In English</h2>
-  <div lang="en">
-    <p>You can delete your account at any time, free of charge.</p>
-    <ul>
-      <li><b>In the game:</b> sign in, open <b>Settings → Account → Delete account</b>, type <b>DELETE</b> (or your hero's
-        name) and your password.</li>
-      <li><b>On the web:</b> use the deletion form linked above (same username and password as the game), or e-mail us
-        from the address registered on the account.</li>
-      <li>Every device is signed out right away. After 14 days your heroes, progress, items, friends and block lists,
-        sessions, e-mail, username and password are permanently erased. Signing in to the game before that date cancels
-        the request. Records the law requires us to keep (moderation sanctions, purchase receipts if any) stay linked
-        only to an internal code with no personal data.</li>
-    </ul>
+    <section class="wiki-card legal-bloco">
+      <h2>O que acontece depois do pedido</h2>
+      <ul>
+        <li><b>Na hora:</b> todos os aparelhos saem da conta; seus heróis somem do ranking e não entram mais no mundo.</li>
+        <li><b>14 dias para desistir:</b> entrar no jogo com a sua senha antes da data informada cancela o pedido.</li>
+        <li><b>Depois do prazo, apagamos de vez:</b> heróis, progresso, itens, lista de amigos e de bloqueados, sessões,
+          e-mail, login e senha.</li>
+        <li><b>O que fica, sem identificar você:</b> registros que a lei manda guardar (por exemplo, punições de moderação
+          e comprovantes de compra, se existirem) ficam ligados só a um código interno, sem e-mail, login nem nome de herói.
+          O diagnóstico anônimo do jogo nunca teve dado seu. Os registros técnicos do servidor somem sozinhos em até 14 dias.</li>
+      </ul>
+    </section>
+
+    <section class="wiki-card legal-bloco" lang="en">
+      <h2>In English</h2>
+      <p>You can delete your account at any time, free of charge.</p>
+      <ul>
+        <li><b>In the game:</b> sign in, open <b>Settings → Account → Delete account</b>, type <b>DELETE</b> (or your hero's
+          name) and your password.</li>
+        <li><b>On the web:</b> use the deletion form linked above (same username and password as the game), or e-mail us
+          from the address registered on the account.</li>
+        <li>Every device is signed out right away. After 14 days your heroes, progress, items, friends and block lists,
+          sessions, e-mail, username and password are permanently erased. Signing in to the game before that date cancels
+          the request. Records the law requires us to keep (moderation sanctions, purchase receipts if any) stay linked
+          only to an internal code with no personal data.</li>
+      </ul>
+    </section>
   </div>
 </main>
-<footer><a href="/">MMORPG 3D</a> · Project-Games505</footer>
+
+<footer class="rodape">
+  <div class="caixa">
+    <p class="rodape-marca">MMORPG <b>3D</b> · Project-Games505</p>
+    <p class="rodape-pe"><a href="index.html">Página inicial</a> · <a href="wiki.html">Wiki</a> · <a href="privacidade.html">Privacidade</a> · <a href="termos.html">Termos de uso</a></p>
+  </div>
+</footer>
+
 <script>
+(function () {
+  'use strict';
+
+  function setTema(t) {
+    document.documentElement.dataset.modo = t;
+    var btn = document.getElementById('btn-tema');
+    if (btn) btn.setAttribute('aria-pressed', String(t === 'sombra'));
+    var txt = document.getElementById('tema-txt');
+    if (txt) txt.textContent = t === 'sombra' ? 'Luz' : 'Sombra';
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', t === 'sombra' ? '#0d0c14' : '#f6f0e2');
+    try { localStorage.setItem('tema', t); } catch (e) {}
+  }
+  var btnTema = document.getElementById('btn-tema');
+  if (btnTema) btnTema.addEventListener('click', function () {
+    setTema(document.documentElement.dataset.modo === 'sombra' ? 'luz' : 'sombra');
+  });
+  setTema(document.documentElement.dataset.modo || 'sombra');
+
   // O endereço do formulário e o e-mail vêm do config.json (mexer sem tocar em código, como o resto do site).
   // Sem endereço configurado, a página mostra só o caminho pelo e-mail.
   fetch('config.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (c) {
@@ -86,6 +137,7 @@
       a.textContent = email;
     }
   }).catch(function () { /* sem config: fica o texto padrão */ });
+})();
 </script>
 </body>
 </html>

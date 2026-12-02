@@ -19,6 +19,55 @@
     });
   }
 
+  /* ---------- Faixa superior minimizável para 1 linha com carrossel (mesmo comportamento de index.html) ---------- */
+  function iniciarAvisoDev() {
+    var box = $('#aviso-dev'), btn = $('#btn-fechar-dev'), corpo = $('#aviso-dev-corpo'), trilha = $('#aviso-dev-trilha');
+    if (!box || !btn || !corpo || !trilha) return;
+    var reduzido = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var mobile = window.matchMedia('(max-width: 640px)');
+
+    function atualizarCarrossel() {
+      var clone = $('.aviso-dev-clone', trilha);
+      if (clone) clone.remove();
+      box.classList.remove('com-carrossel');
+      if (!box.classList.contains('minimizado') || reduzido) return;
+      var item = $('.aviso-dev-item', trilha);
+      if (!item) return;
+      if (item.scrollWidth > corpo.clientWidth + 6) {
+        var dup = item.cloneNode(true);
+        dup.classList.add('aviso-dev-clone');
+        dup.setAttribute('aria-hidden', 'true');
+        $$('a', dup).forEach(function (a) { a.tabIndex = -1; });
+        trilha.appendChild(dup);
+        box.classList.add('com-carrossel');
+      }
+    }
+
+    function aplicar(min, salvar) {
+      box.classList.toggle('minimizado', min);
+      btn.setAttribute('aria-expanded', String(!min));
+      btn.textContent = min ? '▾' : '▴';
+      btn.setAttribute('aria-label', min ? 'Expandir aviso' : 'Minimizar aviso');
+      if (salvar) { try { sessionStorage.setItem('devBannerMin', min ? '1' : '0'); } catch (e) {} }
+      requestAnimationFrame(atualizarCarrossel);
+    }
+
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      aplicar(!box.classList.contains('minimizado'), true);
+    });
+    corpo.addEventListener('click', function (e) {
+      if (!box.classList.contains('minimizado')) return;
+      if (e.target && e.target.closest && e.target.closest('a')) return;
+      aplicar(false, true);
+    });
+
+    var salvo = null;
+    try { salvo = sessionStorage.getItem('devBannerMin'); } catch (e) {}
+    aplicar(salvo !== null ? salvo === '1' : mobile.matches, false);
+    window.addEventListener('resize', atualizarCarrossel, { passive: true });
+  }
+
   /* ---------- Tema Luz / Sombra (compartilhado com index.html) ---------- */
   function aplicarTema(t) {
     document.documentElement.dataset.modo = t;
@@ -247,6 +296,7 @@
   }
 
   /* ---------- Inicialização ---------- */
+  iniciarAvisoDev();
   iniciarTema();
   iniciarNav();
   iniciarBusca();

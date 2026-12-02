@@ -3,11 +3,11 @@
     {
       "id": "combate",
       "titulo": "O combate",
-      "gancho": "Esquive no último instante e a ultimate carrega mais rápido.",
+      "gancho": "Leia o golpe, esquive no último instante, encadeie combos da sua classe e empunhe até duas armas.",
       "topicos": [
-        "Combo de três golpes com espada e arco",
-        "Cada arma tem o seu recurso: Fúria, Foco ou Mana",
-        "A esquiva perfeita enche o medidor da ultimate"
+        "Combo de três golpes, par de armas alternado (duas adagas ou espadas) e recurso próprio por arma",
+        "Combos táticos de classe: aplique marcas no alvo e detone reações de alto impacto",
+        "A esquiva perfeita cancela animações no meio e carrega sua ultimate mais rápido"
       ],
       "onde": "Treine na Ilha do Mestre de Armas, no começo do jogo.",
       "quando": "Desde o primeiro passo, no tutorial.",
@@ -19,14 +19,25 @@
       "guia": [
         {
           "tipo": "h",
-          "texto": "Combo"
+          "texto": "Combo e par de armas"
         },
         {
           "tipo": "ul",
           "itens": [
             "Espada: corte diagonal, corte de volta e estocada que empurra. Arco: tiro, tiro e tiro carregado que atravessa um inimigo.",
+            "Par de armas: equipe uma segunda arma de uma mão (como duas adagas ou espadas) para golpear alternando as duas mãos com ritmo contínuo.",
             "No PC, aperte de novo logo depois de a arma ficar pronta para encadear. No celular, segurar o ATACAR faz o combo sozinho.",
             "O servidor confere o ritmo: golpe fora do tempo sai como o primeiro."
+          ]
+        },
+        {
+          "tipo": "h",
+          "texto": "Combos táticos de classe"
+        },
+        {
+          "tipo": "ul",
+          "itens": [
+            "Cada classe possui habilidades que deixam marcas no inimigo (como Desequilibrado, Alvo Marcado, Vulnerável ou Julgado) e golpes finalizadores que consomem a marca para causar dano extra ou controle."
           ]
         },
         {
@@ -525,6 +536,49 @@
         {
           "tipo": "p",
           "texto": "Cada grupo de pontos investidos acende uma estrela, e as linhas acendem quando as duas pontas estão acesas. Cada constelação mostra quantas estrelas estão acesas, quanto falta para a próxima e o custo do próximo ponto. Tocar nela investe um ponto: é o mesmo pedido do \"+\", e o servidor confere o custo, que cresce."
+        }
+      ]
+    },
+    {
+      "id": "crisol",
+      "titulo": "O Crisol da Guardiã",
+      "gancho": "Ondas cada vez mais duras, atiradores cercando e um chefe no fim — veja até onde seu herói aguenta.",
+      "topicos": [
+        "Ondas crescentes com bandos, atiradores, elites e chefe",
+        "Teste sua build, esquiva e combos táticos sem depender do mapa aberto",
+        "Quanto mais longe você chega, melhor a recompensa ao concluir"
+      ],
+      "onde": "Fale com a Guardiã na arena de ondas, acessível pela Vila do Poço.",
+      "quando": "A partir do nível 10.",
+      "nivel": 10,
+      "foto": null,
+      "fotoFalta": "herói enfrentando uma onda de inimigos na arena do Crisol sob iluminação dramática",
+      "fotoNota": null,
+      "estado": "completo",
+      "guia": [
+        {
+          "tipo": "h",
+          "texto": "Como funciona o Crisol"
+        },
+        {
+          "tipo": "ul",
+          "itens": [
+            "O Crisol coloca você numa arena fechada contra ondas consecutivas de inimigos cada vez mais difíceis.",
+            "Cada onda mistura combatentes corpo a corpo, atiradores que procuram ângulo e, nos momentos decisivos, elites e chefes.",
+            "É o melhor lugar para treinar posicionamento, leitura de avisos no chão, esquiva perfeita e combos da sua classe."
+          ]
+        },
+        {
+          "tipo": "h",
+          "texto": "Dicas para ir mais longe"
+        },
+        {
+          "tipo": "ul",
+          "itens": [
+            "Derrube os atiradores primeiro: arqueiros e magos recuam e cercam enquanto o bando segura você de frente.",
+            "Guarde a esquiva para os avisos vermelhos: golpes carregados, giros em área e explosões de elites Voláteis punem quem fica parado.",
+            "Traga poções e equipamento em dia: quanto maior a onda, mais os monstros exigem ritmo e controle do espaço."
+          ]
         }
       ]
     },
@@ -1123,6 +1177,37 @@
       ]
     },
     {
+      "id": "rotina-e-diarias",
+      "titulo": "Rotina do aventureiro e diárias",
+      "gancho": "Variar o que você faz no dia rende XP extra, e as primeiras vitórias em chefes pagam bônus diário.",
+      "topicos": [
+        "Bônus de variedade na primeira vez do dia em cada atividade (caça, coleta, encomenda, contrato e Gruta)",
+        "Tarefas diárias variadas que incluem coleta e entrega de encomendas além de abates",
+        "Bônus de primeira vitória do dia ao derrubar chefes"
+      ],
+      "onde": "Quadro de diárias, encomendas da Vila do Poço, contratos do reino e chefes de região.",
+      "quando": "Liberado em breve — ativação programada no calendário de novidades.",
+      "nivel": 5,
+      "foto": null,
+      "fotoFalta": "quadro de encomendas e diárias na praça da Vila do Poço ao entardecer",
+      "fotoNota": null,
+      "estado": "em breve",
+      "guia": [
+        {
+          "tipo": "h",
+          "texto": "O que muda na sua jornada diária"
+        },
+        {
+          "tipo": "ul",
+          "itens": [
+            "XP de variedade: a primeira vez no dia em que você faz cada tipo de atividade (caça, diária, coleta, encomenda, contrato ou Gruta) rende um bônus extra de experiência.",
+            "Diárias mais variadas: além de caçar monstros, o sorteio diário passa a trazer missões de coleta e entrega de encomendas.",
+            "Primeira vitória do dia em chefes: os primeiros chefes derrubados no dia pagam experiência e ouro extras, premiando quem varia de desafio."
+          ]
+        }
+      ]
+    },
+    {
       "id": "eventos-do-mundo",
       "titulo": "Ronda da Sentinela e Caravana do Mercador",
       "gancho": "De tempos em tempos a Vila do Poço recebe visita: feras de elite na cerca e um mercador na estrada.",
@@ -1180,6 +1265,77 @@
             "Perdi o aviso no chat: escreva /eventos.",
             "Não vejo o Mercador: ele só aparece na vila enquanto a Caravana está na estrada.",
             "O comprar não funciona longe dele: é preciso estar perto do Mercador."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "expedicao-eco-raso",
+      "titulo": "A Expedição do Eco Raso",
+      "gancho": "Reúna seu grupo perto da Gruta para encarar a primeira expedição com baús semanais e Fragmentos.",
+      "topicos": [
+        "Instância cooperativa com foco em trabalho em equipe e leitura de combate",
+        "Baús semanais de prestígio com peça garantida para seus espaços mais atrasados",
+        "Rende Fragmentos por conta para trocar na Loja de Fragmentos"
+      ],
+      "onde": "Fale com Iara perto da Gruta das Raízes (cadeia \"O Chamado do Eco\") ou procure grupo pelo chat de expedição.",
+      "quando": "Oferta a partir do nível 22, recomendado nível 25 — abertura programada no calendário do servidor.",
+      "nivel": 25,
+      "foto": null,
+      "fotoFalta": "grupo de heróis entrando na Expedição do Eco Raso com Iara próxima ao portal",
+      "fotoNota": null,
+      "estado": "em breve",
+      "guia": [
+        {
+          "tipo": "h",
+          "texto": "Como descobrir e entrar"
+        },
+        {
+          "tipo": "ul",
+          "itens": [
+            "A partir do nível 22, o Peregrino na Vila do Poço menciona Iara, que oferece a cadeia curta \"O Chamado do Eco\" levando até a entrada da expedição.",
+            "Você também vê o marcador de espadas no mapa e pode formar equipe com outros aventureiros."
+          ]
+        },
+        {
+          "tipo": "h",
+          "texto": "Recompensas"
+        },
+        {
+          "tipo": "ul",
+          "itens": [
+            "Baús de prestígio semanais: garantem uma peça voltada aos espaços de equipamento mais atrasados do seu herói.",
+            "Carteira de Fragmentos: os Fragmentos ganhos na conclusão ficam guardados na sua conta e podem ser trocados na Loja de Fragmentos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "armas-unicas-e-estilhacos",
+      "titulo": "Estilhaços e Armas Únicas",
+      "gancho": "Cada chefe derrubado aproxima você da sua Arma de Origem — e a sorte contra o azar nunca para de subir.",
+      "topicos": [
+        "Cadeia determinística: junte Estilhaços para forjar Núcleos e sua Arma de Origem",
+        "Armas Únicas raras que mudam o jeito de jogar da sua classe",
+        "Garantia contra o azar: cada vitória sem drop aumenta sua chance até cair"
+      ],
+      "onde": "Chefes de região, elites de caça, Expedições e eventos em grupo.",
+      "quando": "Liberação programada no calendário do servidor (Semana 4).",
+      "nivel": 25,
+      "foto": null,
+      "fotoFalta": "feixe dourado de arma única caída no chão após a queda de um chefe",
+      "fotoNota": null,
+      "estado": "em breve",
+      "guia": [
+        {
+          "tipo": "h",
+          "texto": "Dois caminhos para armas marcantes"
+        },
+        {
+          "tipo": "ul",
+          "itens": [
+            "Caminho constante (Estilhaços): derrotar chefes, elites e expedições rende Estilhaços semanais que viram Núcleos e forjam sua Arma de Origem — progresso real mesmo sem sorte no drop.",
+            "Caminho da emoção (Armas Únicas): drops raros e cobiçados com identidade própria. Se a sorte demorar, a barra de garantia sobe a cada tentativa até assegurar sua recompensa."
           ]
         }
       ]

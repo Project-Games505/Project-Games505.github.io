@@ -7,14 +7,14 @@
 <meta name="description" content="RPG online de ação para PC e Android. Dois reinos rivais, capitais com reputação e portões, e algo que dorme sob a Vila do Poço. Jogue online ou offline.">
 <meta property="og:title" content="MMORPG 3D — Algo dorme sob o Poço">
 <meta property="og:description" content="Dois reinos rivais, combate isométrico e um mundo que não devia acordar. PC e Android.">
-<meta property="og:image" content="img/mundo-vila.webp">
+<meta property="og:image" content="img/hero-portal.webp">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#14121c">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Alegreya:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=20261123a">
+<link rel="stylesheet" href="css/style.css?v=20261201c">
 <script>
   // tema antes do primeiro desenho (evita piscar)
   (function () {
@@ -35,15 +35,19 @@
 <div class="fragmentos" id="fragmentos" aria-hidden="true"><span class="fragmentos-barra" id="fragmentos-barra"></span></div>
 
 <div class="topo-wrap" id="topo-wrap">
-  <!-- Aviso de jogo em desenvolvimento (fechável na sessão) -->
+  <!-- Faixa de aviso de desenvolvimento (minimizável para 1 linha com carrossel suave; tocar expande) -->
   <div class="aviso-dev" id="aviso-dev" role="region" aria-label="Aviso de desenvolvimento" data-i18n-attr="aria-label:dev.aria">
     <div class="caixa aviso-dev-in">
-      <p>
-        <span class="dev-selo" data-i18n="dev.badge">Em desenvolvimento</span>
-        <span data-i18n="dev.banner">O jogo está em construção ativa — bugs, ajustes de balanceamento e manutenções imprevistas podem acontecer.</span>
-        <a href="#aviso-dev-dl" data-i18n="dev.more">Saiba mais</a>
-      </p>
-      <button type="button" class="aviso-dev-fechar" id="btn-fechar-dev" aria-label="Fechar aviso" data-i18n-attr="aria-label:dev.close">✕</button>
+      <div class="aviso-dev-corpo" id="aviso-dev-corpo">
+        <div class="aviso-dev-trilha" id="aviso-dev-trilha">
+          <p class="aviso-dev-item">
+            <span class="dev-selo" data-i18n="dev.badge">Em desenvolvimento</span>
+            <span data-i18n="dev.banner">O jogo está em construção ativa — bugs, ajustes de balanceamento e manutenções imprevistas podem acontecer.</span>
+            <a href="#aviso-dev-dl" data-i18n="dev.more">Saiba mais</a>
+          </p>
+        </div>
+      </div>
+      <button type="button" class="aviso-dev-fechar" id="btn-fechar-dev" aria-expanded="true" aria-label="Minimizar aviso" data-i18n-attr="aria-label:dev.min">▴</button>
     </div>
   </div>
 
@@ -86,16 +90,19 @@
 <!-- ===================== 1. HERO + STATUS AO VIVO INTEGRADO ===================== -->
 <section class="hero" id="inicio">
   <div class="hero-fundo" aria-hidden="true">
-    <img src="img/hero-vila.webp" alt="" fetchpriority="high" width="1440" height="765">
+    <img src="img/hero-portal.webp" alt="" fetchpriority="high" width="1376" height="768">
   </div>
   <div class="hero-ceu" aria-hidden="true"><span class="hero-lua"></span></div>
+  <div class="hero-vinheta" aria-hidden="true"></div>
+  <canvas class="hero-brasas" id="hero-brasas" aria-hidden="true"></canvas>
   <div class="hero-txt">
-    <p class="sobretitulo" data-i18n="hero.kicker">RPG online de ação · PC e Android · Em desenvolvimento</p>
+    <p class="sobretitulo" data-i18n="hero.kicker">MMORPG sombrio de ação · PC e Android · Playtest aberto</p>
     <h1 class="hero-titulo">
       <span data-i18n="hero.title1">Algo dorme</span>
       <span class="hero-titulo-2" data-i18n="hero.title2">sob o Poço.</span>
     </h1>
-    <p class="hero-sub" data-i18n="hero.sub">Dois reinos rivais, capitais com reputação e portões, combate isométrico e uma vila que canta para não acordar o que está lá embaixo. Jogue online ou offline — o começo está aqui, o resto só jogando.</p>
+    <div class="hero-ornamento" aria-hidden="true"><span></span></div>
+    <p class="hero-sub" data-i18n="hero.sub">Combate tático de leitura e esquiva, risco real com Bênçãos, economia viva entre cidades e dois reinos rivais. Jogue online ou offline — o começo está na Vila do Poço, o resto só jogando.</p>
     <div class="hero-acoes">
       <a class="btn btn-ouro" href="#baixar" data-i18n="hero.cta">Baixar o jogo</a>
       <a class="btn btn-fantasma" href="#despertar" data-i18n="hero.trailer">Ver o trailer</a>
@@ -135,6 +142,51 @@
         </div>
       </div>
       <p class="status-nota" id="st-nota" data-i18n="status.note">Versão em desenvolvimento aberto: o servidor online funciona com conta gratuita e o modo offline é liberado sem conta.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 1B. OS 3 PILARES + ESTA SEMANA NO MUNDO ===================== -->
+<section class="secao luz pilares-secao" id="pilares" aria-labelledby="pil-titulo">
+  <div class="caixa">
+    <div class="pil-topo">
+      <p class="capitulo-num" data-i18n="pil.kicker">Por que este mundo é diferente</p>
+      <h2 id="pil-titulo" data-i18n="pil.title">Três pilares, nenhuma muleta</h2>
+    </div>
+    <ul class="pilares-grade">
+      <li class="pilar-card">
+        <span class="pilar-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M14.5 3.5L20.5 9.5L9 21H3V15L14.5 3.5Z"/><path d="M12 6L18 12"/></svg>
+        </span>
+        <h3 data-i18n="pil.p1t">Combate de leitura e esquiva</h3>
+        <p data-i18n="pil.p1p">Cada golpe tem sinal e ritmo. Posicione-se, esquive no último instante, encadeie combos táticos da sua classe e vença pela habilidade.</p>
+      </li>
+      <li class="pilar-card">
+        <span class="pilar-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 2L19 6V12C19 16.5 16 20 12 22C8 20 5 16.5 5 12V6L12 2Z"/><path d="M12 8V16M8.5 12H15.5"/></svg>
+        </span>
+        <h3 data-i18n="pil.p2t">Risco real e drops marcantes</h3>
+        <p data-i18n="pil.p2p">Morrer pesa de verdade, mas Bênçãos aliviam a perda quando você arrisca fundo. Forje, encante e persiga itens raros com afixos que mudam sua build.</p>
+      </li>
+      <li class="pilar-card">
+        <span class="pilar-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3.5 12H20.5M12 3C14.8 6 14.8 18 12 21M12 3C9.2 6 9.2 18 12 21"/></svg>
+        </span>
+        <h3 data-i18n="pil.p3t">Mundo persistente e vivo</h3>
+        <p data-i18n="pil.p3p">Economia movida por cidades e jogadores, coleta e ofícios, aventuras em grupo, guildas, escolha entre Aurora e Nocturna e PvP aberto.</p>
+      </li>
+    </ul>
+
+    <!-- Bloco dinâmico "Esta semana no mundo" (lido de site/data/eventos-semana.json) -->
+    <div class="semana-bloco" id="semana-mundo" hidden>
+      <div class="semana-topo">
+        <div>
+          <p class="capitulo-num" data-i18n="wknd.kicker">Pulso do servidor</p>
+          <h3 id="wknd-titulo" data-i18n="wknd.title">Esta semana no mundo</h3>
+        </div>
+        <a class="semana-ver-mais" href="#novidades" data-i18n="wknd.all">Ver todas as novidades →</a>
+      </div>
+      <div class="semana-grade" id="semana-grade" aria-live="polite"></div>
     </div>
   </div>
 </section>
@@ -571,6 +623,14 @@
       </article>
     </div>
 
+    <div class="dl-comunidade" id="dl-comunidade" hidden>
+      <p data-i18n="dl.discordLead">Quer combinar grupo, acompanhar as novidades da semana ou dar feedback direto para quem faz o jogo?</p>
+      <a class="btn btn-discord" data-discord-cta href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 5.5A16 16 0 0 0 15.6 4.3l-.5 1a14.8 14.8 0 0 0-6.2 0l-.5-1A16 16 0 0 0 4.5 5.5C2 9.2 1.3 12.8 1.6 16.4A16.2 16.2 0 0 0 6.5 19l1-1.6a10 10 0 0 1-1.6-.8l.4-.3a11.5 11.5 0 0 0 11.4 0l.4.3a10 10 0 0 1-1.6.8l1 1.6a16.2 16.2 0 0 0 4.9-2.6c.4-4.2-.7-7.8-2.9-10.9Z"/><circle cx="9.2" cy="12.6" r="1.3"/><circle cx="14.8" cy="12.6" r="1.3"/></svg>
+        <span data-i18n="ct.discordBtn">Entrar no Discord</span>
+      </a>
+    </div>
+
     <div class="aviso-dev-caixa" id="aviso-dev-dl">
       <h3 data-i18n="dl.devTitle">Jogo em desenvolvimento ativo</h3>
       <p data-i18n="dl.note">Este projeto é feito por uma equipe indie pequena e recebe mudanças frequentes. Por isso, <b>podem ocorrer bugs, reinícios de servidor, ajustes de balanceamento ou pequenos imprevistos sem aviso prévio</b>. O modo offline funciona mesmo sem conexão — e se encontrar algo fora do lugar, mande pelo botão de <b>Feedback</b> dentro do jogo.</p>
@@ -583,10 +643,16 @@
   <div class="caixa estreita centro">
     <h2 id="ct-titulo" data-i18n="ct.title">Mande um corvo</h2>
     <p class="lead" data-i18n="ct.lead">Dúvida, bug, sugestão ou só contar o que achou da história? Escreva para a gente — ou use o botão de Feedback dentro do jogo.</p>
-    <a class="btn btn-ouro btn-email" id="btn-email" href="#contato" aria-disabled="true">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>
-      <span id="email-txt" data-i18n="ct.soon">E-mail do jogo em breve</span>
-    </a>
+    <div class="contato-acoes">
+      <a class="btn btn-ouro btn-email" id="btn-email" href="#contato" aria-disabled="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>
+        <span id="email-txt" data-i18n="ct.soon">E-mail do jogo em breve</span>
+      </a>
+      <a class="btn btn-discord" id="btn-discord-contato" data-discord-cta href="#" target="_blank" rel="noopener" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 5.5A16 16 0 0 0 15.6 4.3l-.5 1a14.8 14.8 0 0 0-6.2 0l-.5-1A16 16 0 0 0 4.5 5.5C2 9.2 1.3 12.8 1.6 16.4A16.2 16.2 0 0 0 6.5 19l1-1.6a10 10 0 0 1-1.6-.8l.4-.3a11.5 11.5 0 0 0 11.4 0l.4.3a10 10 0 0 1-1.6.8l1 1.6a16.2 16.2 0 0 0 4.9-2.6c.4-4.2-.7-7.8-2.9-10.9Z"/><circle cx="9.2" cy="12.6" r="1.3"/><circle cx="14.8" cy="12.6" r="1.3"/></svg>
+        <span data-i18n="ct.discordBtn">Entrar no Discord</span>
+      </a>
+    </div>
     <p class="contato-discord" data-i18n="ct.discord">Comunidade no Discord: em breve.</p>
     <div class="equipe">
       <p><b>Lucas Velozo</b> <span data-i18n="ct.lucas">rede, mundo, backend e interface</span></p>
@@ -644,7 +710,7 @@
   <div class="caixa">
     <p class="rodape-marca">MMORPG <b>3D</b> · Project-Games505</p>
     <p data-i18n="ft.credits">Feito em Unity com servidor próprio. Assets de terceiros em domínio público (CC0): <a href="https://kaylousberg.itch.io/" rel="noopener">KayKit</a>, <a href="https://kenney.nl/" rel="noopener">Kenney</a>, <a href="https://ambientcg.com/" rel="noopener">ambientCG</a> e a música <i>Medieval: Harvest Season</i> (RandomMind).</p>
-    <p class="rodape-pe"><span>© 2026 Project-Games505</span> · <span id="rodape-versao">v0.5.0</span> · <a href="#inicio" data-i18n="ft.top">Voltar ao topo</a> · <a href="privacidade.html" data-i18n="ft.privacy">Privacidade</a> · <a href="termos.html" data-i18n="ft.terms">Termos de uso</a> · <a href="excluir-conta.html" data-i18n="ft.delete">Excluir conta</a><span id="rodape-conta" hidden> · <a id="rodape-conta-link" href="#" rel="noopener" data-i18n="ft.account">Minha conta</a></span></p>
+    <p class="rodape-pe"><span>© 2026 Project-Games505</span> · <span id="rodape-versao">v0.5.0</span> · <a href="#inicio" data-i18n="ft.top">Voltar ao topo</a> · <a href="press.html" data-i18n="ft.press">Press Kit</a> · <a href="privacidade.html" data-i18n="ft.privacy">Privacidade</a> · <a href="termos.html" data-i18n="ft.terms">Termos de uso</a> · <a href="excluir-conta.html" data-i18n="ft.delete">Excluir conta</a><span id="rodape-conta" hidden> · <a id="rodape-conta-link" href="#" rel="noopener" data-i18n="ft.account">Minha conta</a></span></p>
   </div>
 </footer>
 
@@ -671,7 +737,7 @@
   </defs>
 </svg>
 
-<script src="js/i18n.js?v=20261123a"></script>
-<script src="js/main.js?v=20261123a"></script>
+<script src="js/i18n.js?v=20261201c"></script>
+<script src="js/main.js?v=20261201c"></script>
 </body>
 </html>

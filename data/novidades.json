@@ -1,36 +1,36 @@
 {
   "novidades": [
     {
+      "titulo": "Painel de Eventos ao vivo e novos guias de Mercado, Ofícios e Poço",
+      "resumo": "O painel de Eventos do Mundo (E) agora destaca o que está ativo no servidor (como Contra-golpe, tarefas de variedade, Expedições e Estilhaç…"
+    },
+    {
+      "titulo": "Celular mais rápido na Vila sem perder o chão bonito",
+      "resumo": "No celular, o chão volta a ter textura de perto (pedra, grama e terra nítidas) e a Vila do Poço deve rodar bem mais leve: o terreno agora é…"
+    },
+    {
+      "titulo": "A escuridão do Subterrâneo volta a esconder os monstros",
+      "resumo": "Jogando online, os monstros do Subterrâneo voltam a sumir no escuro e só aparecem dentro da luz da sua lanterna, da Lúmen ou de um santuári…"
+    },
+    {
+      "titulo": "Combate em grupo com marcas sincronizadas e monstros com ritmo mais vivo",
+      "resumo": "As marcas de combo, pilhas de sangramento, debuffs e buffs em monstros e jogadores agora vêm direto do servidor em tempo real — inclusive m…"
+    },
+    {
+      "titulo": "Marcas nos monstros e buffs/debuffs separados na HUD",
+      "resumo": "A barra abaixo da sua vida agora mostra apenas os buffs e efeitos negativos sofridos pelo próprio herói (como Escudo, Bênção, Grito, Lentid…"
+    },
+    {
+      "titulo": "Nova tela de entrada, campos destacados e seleção 3D de heróis",
+      "resumo": "A abertura, o login e o cadastro ganharam nova arte sombria viva e visual de portal escuro em ardósia e ouro, com destaque claro no campo o…"
+    },
+    {
       "titulo": "Monstros plantam os pés ao preparar habilidades",
       "resumo": "Monstros e chefes agora param de deslizar no chão no instante em que começam a preparar um golpe carregado, giro em área, leque de flechas,…"
     },
     {
       "titulo": "Bandos que chamam reforço e lacaios que recuam ao perder o líder",
       "resumo": "Monstros do mesmo bando agora reagem melhor à luta: um membro pode parar por 2 s num grito visível (\"!\") para acordar colegas ainda parados…"
-    },
-    {
-      "titulo": "Monstros que cercam de verdade e golpes novos com aviso",
-      "resumo": "Bandos de monstros agora cercam você por todos os lados, arqueiros e magos procuram ângulo de tiro e dão passos laterais, e monstros mais a…"
-    },
-    {
-      "titulo": "Arqueiros que recuam encarando você e rajada de dois tiros",
-      "resumo": "Os arqueiros e besteiros agora recuam um passo mantendo o corpo virado para você, com animação própria de ré em vez de dar as costas (a ron…"
-    },
-    {
-      "titulo": "Crisol da Guardiã de verdade: monstros que aguentam, atiradores e chefe",
-      "resumo": "No Crisol, os monstros da onda agora aguentam o mesmo que um monstro do seu nível lá fora (uns 4 golpes com equipamento comum) — antes muit…"
-    },
-    {
-      "titulo": "Monstros mais vivos: arqueiro que recua, pés no chão e arco de verdade",
-      "resumo": "Arqueiros e magos agora dão um ou dois passos para trás quando você chega perto, param e atiram — e nesse instante parados ficam abertos pa…"
-    },
-    {
-      "titulo": "Par de armas: duas adagas golpeando alternado",
-      "resumo": "O Ladino (e quem mais quiser) pode pôr uma 2ª arma de 1 mão na mão secundária: o golpe básico alterna as mãos, cada golpe com a arma daquel…"
-    },
-    {
-      "titulo": "Seta e \"!\" das missões mais certeiros",
-      "resumo": "Com recompensa do Livro de Primeiros Passos esperando, a seta agora aponta o Arauto da Vila quando você está na vila (antes podia apontar u…"
     }
   ]
 }

@@ -10,6 +10,8 @@
     'dev.banner': 'The game is in active development — bugs, balance tweaks and unexpected maintenance may happen.',
     'dev.more': 'Learn more',
     'dev.close': 'Dismiss notice',
+    'dev.min': 'Minimize notice',
+    'dev.expand': 'Expand notice',
 
     'nav.awakening': 'The Awakening', 'nav.vitrine': 'World Guide', 'nav.game': 'Combat',
     'nav.story': 'Story', 'nav.community': 'Community', 'nav.wiki': 'Wiki', 'nav.contact': 'Contact',
@@ -17,10 +19,23 @@
     'nav.ranking': 'Leaderboard', 'nav.tutorials': 'First steps',
     'theme.label': 'Switch between Light and Shadow', 'theme.dark': 'Shadow', 'theme.light': 'Light',
 
-    'hero.kicker': 'Online action RPG · PC and Android · In development',
+    'hero.kicker': 'Dark fantasy action MMORPG · PC and Android · Open Playtest',
     'hero.title1': 'Something sleeps', 'hero.title2': 'beneath the Well.',
-    'hero.sub': 'Two rival kingdoms, capitals with reputation and gates, isometric action combat and a village that sings so the thing below never wakes. Play online or offline — the start is here, the rest only by playing.',
+    'hero.sub': 'Tactical read-and-dodge combat, real death stakes softened by Blessings, living city economies and two rival kingdoms. Play online or offline — the start is in the Village of the Well, the rest only by playing.',
     'hero.cta': 'Download the game', 'hero.trailer': 'Watch the trailer',
+
+    'pil.kicker': 'Why this world feels different',
+    'pil.title': 'Three pillars, no crutches',
+    'pil.p1t': 'Read-and-dodge tactical combat',
+    'pil.p1p': 'Every strike has a tell and rhythm. Watch your footing, dodge at the last instant, chain class combos and win through skill.',
+    'pil.p2t': 'Real stakes and chase drops',
+    'pil.p2p': 'Dying truly hurts, while Blessings cushion the risk when you push deeper. Forge, enchant and chase rare affixes that reshape your build.',
+    'pil.p3t': 'A living, persistent world',
+    'pil.p3p': 'City- and player-driven markets, gathering and crafts, party expeditions, guilds, Aurora vs. Nocturna allegiance and open PvP.',
+
+    'wknd.kicker': 'Server pulse',
+    'wknd.title': 'This week in the world',
+    'wknd.all': 'See all news →',
 
     'status.loading': 'Asking the server…', 'status.title': 'State of the realm', 'status.server': 'Server',
     'status.players': 'Heroes online', 'status.version': 'Version', 'status.offline': 'Offline mode',
@@ -139,16 +154,17 @@
     'fr.more': 'Read more in the wiki',
 
     'dl.kicker': 'Downloads', 'dl.title': 'Go down with your own light', 'dl.soon': 'Coming soon', 'dl.iosmeta': 'iPhone and iPad', 'dl.yours': 'Your system',
+    'dl.discordLead': 'Want to form a party, follow weekly updates or send feedback straight to the developers?',
     'dl.devTitle': 'Game in active development',
     'dl.note': 'This project is built by a small indie team and evolves constantly. Because of that, <b>bugs, server restarts, balance tweaks or unexpected hiccups may happen</b>. Offline mode works even without a connection — and if you spot anything odd, send it through the in-game <b>Feedback</b> button.',
 
     'ct.title': 'Send a raven',
     'ct.lead': 'A question, a bug, an idea or just want to tell us what you thought of the story? Write to us — or use the Feedback button inside the game.',
-    'ct.soon': 'Game e-mail coming soon', 'ct.discord': 'Discord community: coming soon.',
+    'ct.soon': 'Game e-mail coming soon', 'ct.discord': 'Discord community: coming soon.', 'ct.discordBtn': 'Join Discord',
     'ct.lucas': 'networking, world, backend and interface', 'ct.dinho': 'combat, enemies, quests, economy and story',
 
     'ft.credits': 'Made in Unity with our own server. Third-party assets in the public domain (CC0): <a href="https://kaylousberg.itch.io/" rel="noopener">KayKit</a>, <a href="https://kenney.nl/" rel="noopener">Kenney</a>, <a href="https://ambientcg.com/" rel="noopener">ambientCG</a> and the track <i>Medieval: Harvest Season</i> (RandomMind).',
-    'ft.top': 'Back to top', 'ft.delete': 'Delete account', 'ft.account': 'My account', 'ft.privacy': 'Privacy', 'ft.terms': 'Terms of use'
+    'ft.top': 'Back to top', 'ft.press': 'Press Kit', 'ft.delete': 'Delete account', 'ft.account': 'My account', 'ft.privacy': 'Privacy', 'ft.terms': 'Terms of use'
   };
 
   var MSG = {
@@ -248,10 +264,10 @@
       o: 'After the oath, in your capital: the court is in the lower city, and the contracts courtyard asks you to be Honored.',
       w: 'After the oath (level 20): the courtyard asks for Honored, the hall door Revered and the throne door Exalted.',
       p: ['Daily kingdom contracts pay reputation', 'The hall door and the throne door only open with the right reputation', 'The lower-city court offers blessings, a house and takes material donations'] },
-    'combate': { t: 'Combat', g: 'Dodge at the last instant and your ultimate charges faster.',
+    'combate': { t: 'Combat', g: 'Read the strike, dodge at the last instant, chain class combos and even dual-wield.',
       o: 'Practice on the Weapon Master’s Island, at the start of the game.',
       w: 'From the very first step, in the tutorial.',
-      p: ['Three-hit combo with sword and bow', 'Each weapon has its own resource: Fury, Focus or Mana', 'The perfect dodge fills the ultimate gauge'] },
+      p: ['Three-hit combo, alternating dual-wield (twin daggers or swords) and per-weapon resources', 'Tactical class combos: mark targets and detonate high-impact finishers', 'Perfect dodge cancels animations mid-swing and charges your ultimate faster'] },
     'gruta-das-raizes': { t: 'The Root Grotto and its puzzle', g: 'Turn the rune pillars until the combination matches and the chest opens.',
       o: 'Finish Oda’s chain at the Owls’ Refuge; the Guard Captain unlocks the Grotto, at the end of Owlwood.',
       w: 'The Guard Captain unlocks the Grotto at level 15.',
@@ -339,7 +355,27 @@
     'chefe-do-poco': { t: 'The Bottomless Well boss', g: 'The Bottomless Well will get a boss worthy of it.',
       p: ['Today only the model and the level exist', 'There is no fight yet', 'The Well’s floors open with the Trials'] },
     'guerra-de-reinos': { t: 'The kingdom war', g: 'Aurora and Nocturna will fight over fortresses, but the war has not started.',
-      p: ['Today only the code foundation exists', 'There is no war to play yet', 'Before it, pick your side with the oath'] }
+      p: ['Today only the code foundation exists', 'There is no war to play yet', 'Before it, pick your side with the oath'] },
+    'crisol': { t: 'The Guardian’s Crucible', g: 'Tougher waves, flanking ranged enemies and a boss at the end — see how far your hero holds out.',
+      o: 'Talk to the Guardian at the wave arena, reachable from the Village of the Well.',
+      w: 'From level 10.',
+      p: ['Escalating waves with packs, ranged attackers, elites and a boss', 'Test your build, dodge timing and class combos in a focused arena', 'The further you climb, the stronger the reward'],
+      f: 'Hero fighting a wave of enemies in the Crucible arena under dramatic lighting' },
+    'rotina-e-diarias': { t: 'Adventurer’s routine & dailies', g: 'Mixing up your daily activities grants bonus XP, and your first boss wins pay daily rewards.',
+      o: 'Daily board, Village of the Well orders, kingdom contracts and region bosses.',
+      w: 'Opening soon — scheduled in the live rollout.',
+      p: ['Variety XP bonus on the first run of each activity per day', 'Daily tasks expanding to gathering and order deliveries alongside hunts', 'First-win-of-the-day bonus when defeating bosses'],
+      f: 'Orders and daily quest board in the Village of the Well square at dusk' },
+    'expedicao-eco-raso': { t: 'Shallow Echo Expedition', g: 'Gather a party near the Grotto to take on the first co-op expedition with weekly chests and Fragments.',
+      o: 'Talk to Iara near the Root Grotto (“The Call of the Echo” quest) or form a party.',
+      w: 'Offered from level 22, recommended level 25 — opening soon.',
+      p: ['Co-op instance built around teamwork and combat reading', 'Weekly prestige chests guaranteeing gear for your lagging slots', 'Awards account-wide Fragments for the Fragment Shop'],
+      f: 'Party of heroes entering the Shallow Echo Expedition with Iara beside the portal' },
+    'armas-unicas-e-estilhacos': { t: 'Shards & Unique Weapons', g: 'Every boss kill brings you closer to an Origin Weapon — and bad-luck protection keeps climbing.',
+      o: 'Region bosses, hunt elites, Expeditions and group events.',
+      w: 'Scheduled in the live rollout.',
+      p: ['Deterministic path: gather Shards to forge Cores and your Origin Weapon', 'Rare Unique Weapons that reshape how your class plays', 'Bad-luck protection: every dry kill boosts your drop chance until it lands'],
+      f: 'Golden beam of a unique weapon drop on the ground after a boss falls' }
   };
 
   var PT = {};
