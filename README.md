@@ -8,6 +8,9 @@ HTML + CSS + JS puro, sem build. Publicado pelo GitHub Pages no repo público
 `Project-Games505/Project-Games505.github.io` → **https://project-games505.github.io/**
 (o repo do jogo é privado e o Pages grátis só publica repo público). A fonte fica aqui em `site/`; para
 publicar, copie o conteúdo desta pasta para a raiz da `main` do repo público.
+O jeito oficial é `tools/publish-site-downloads.ps1` (`-OnlySite` só sincroniza). **Nunca edite o repo público direto**: o sync espelha
+`site/` na raiz e apaga o resto, então o que não estiver aqui some (o script recusa rodar nesse caso, e preserva o `CNAME` do domínio próprio).
+Mudança de site vai por branch/PR do repo do jogo e entra no `dev` **antes** do próximo deploy.
 
 ## Mexer sem tocar em código
 

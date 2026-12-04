@@ -1,36 +1,36 @@
 {
   "novidades": [
     {
+      "titulo": "O jogo agora tem nome oficial: Akalantos of Grimwell",
+      "resumo": "O mundo sob o Poço ganhou seu nome oficial e nova cara: Akalantos of Grimwell (akalantosofgrimwell.com.br), com nova arte de abertura, embl…"
+    },
+    {
+      "titulo": "Patrulhas diárias em todas as regiões",
+      "resumo": "Depois de terminar as missões de cada região, o morador que pediu ajuda passa a oferecer uma patrulha por dia: derrote 8 inimigos do seu ní…"
+    },
+    {
+      "titulo": "A história continua: Capítulo 7, O que escreve sozinho",
+      "resumo": "O Grimório volta a escrever depois do Senhor das Cinzas: ajude Orsa, a Barqueira, na orla do Charco, até derrubar o Lich do Charco, e desça…"
+    },
+    {
+      "titulo": "A Oda agora faz parte do Prólogo",
+      "resumo": "A história começa na ordem certa: a Capitã da Guarda manda você ajudar a Oda no Refúgio das Corujas antes de descer à Gruta, porque o Bosqu…"
+    },
+    {
+      "titulo": "Armaduras Leve, Mágica e Pesada e os primeiros conjuntos chegaram",
+      "resumo": "Agora caem dos monstros e saem da bancada armaduras de três estilos para qualquer classe: Leve (esquiva), Mágica e Pesada — cada uma pede o…"
+    },
+    {
+      "titulo": "Presentes da equipe chegam mesmo se você estiver offline",
+      "resumo": "Se a equipe mandar uma caixa de presente enquanto você está fora do jogo, ela fica guardada no correio e aparece no aviso « Presente » assi…"
+    },
+    {
+      "titulo": "Compare equipamento antes de vestir",
+      "resumo": "Ao abrir uma peça na Mochila, você vê na hora o que ganha ou perde contra a que está vestida (verde sobe, vermelho cai), e a Ficha mostra q…"
+    },
+    {
       "titulo": "Painel de Eventos ao vivo e novos guias de Mercado, Ofícios e Poço",
       "resumo": "O painel de Eventos do Mundo (E) agora destaca o que está ativo no servidor (como Contra-golpe, tarefas de variedade, Expedições e Estilhaç…"
-    },
-    {
-      "titulo": "Celular mais rápido na Vila sem perder o chão bonito",
-      "resumo": "No celular, o chão volta a ter textura de perto (pedra, grama e terra nítidas) e a Vila do Poço deve rodar bem mais leve: o terreno agora é…"
-    },
-    {
-      "titulo": "A escuridão do Subterrâneo volta a esconder os monstros",
-      "resumo": "Jogando online, os monstros do Subterrâneo voltam a sumir no escuro e só aparecem dentro da luz da sua lanterna, da Lúmen ou de um santuári…"
-    },
-    {
-      "titulo": "Combate em grupo com marcas sincronizadas e monstros com ritmo mais vivo",
-      "resumo": "As marcas de combo, pilhas de sangramento, debuffs e buffs em monstros e jogadores agora vêm direto do servidor em tempo real — inclusive m…"
-    },
-    {
-      "titulo": "Marcas nos monstros e buffs/debuffs separados na HUD",
-      "resumo": "A barra abaixo da sua vida agora mostra apenas os buffs e efeitos negativos sofridos pelo próprio herói (como Escudo, Bênção, Grito, Lentid…"
-    },
-    {
-      "titulo": "Nova tela de entrada, campos destacados e seleção 3D de heróis",
-      "resumo": "A abertura, o login e o cadastro ganharam nova arte sombria viva e visual de portal escuro em ardósia e ouro, com destaque claro no campo o…"
-    },
-    {
-      "titulo": "Monstros plantam os pés ao preparar habilidades",
-      "resumo": "Monstros e chefes agora param de deslizar no chão no instante em que começam a preparar um golpe carregado, giro em área, leque de flechas,…"
-    },
-    {
-      "titulo": "Bandos que chamam reforço e lacaios que recuam ao perder o líder",
-      "resumo": "Monstros do mesmo bando agora reagem melhor à luta: um membro pode parar por 2 s num grito visível (\"!\") para acordar colegas ainda parados…"
     }
   ]
 }
