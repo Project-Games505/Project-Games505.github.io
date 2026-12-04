@@ -1,4 +1,4 @@
-/* Akalantos of Grimwell — comportamento do site. Sem dependências.
+/* MMORPG 3D — comportamento do site. Sem dependências.
    Dados editáveis sem mexer em código: status.json (estado do servidor) e config.json (e-mail, downloads). */
 (function () {
   'use strict';

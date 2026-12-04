@@ -1,4 +1,4 @@
-/* Akalantos of Grimwell — Wiki oficial (site/wiki.html). Sem dependências; lê data/wiki.json + GET /wiki do painel para Contos das Tavernas. */
+/* MMORPG 3D — Wiki oficial (site/wiki.html). Sem dependências; lê data/wiki.json + GET /wiki do painel para Contos das Tavernas. */
 (function () {
   'use strict';
 
