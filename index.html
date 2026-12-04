@@ -3,18 +3,33 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MMORPG 3D — Algo dorme sob o Poço</title>
-<meta name="description" content="RPG online de ação para PC e Android. Dois reinos rivais, capitais com reputação e portões, e algo que dorme sob a Vila do Poço. Jogue online ou offline.">
-<meta property="og:title" content="MMORPG 3D — Algo dorme sob o Poço">
-<meta property="og:description" content="Dois reinos rivais, combate isométrico e um mundo que não devia acordar. PC e Android.">
-<meta property="og:image" content="img/hero-portal.webp">
+<title>Akalantos of Grimwell — Algo dorme sob o Poço</title>
+<meta name="description" content="Akalantos of Grimwell: RPG online sombrio de ação para PC e Android. Dois reinos rivais, capitais com reputação e portões, e algo que dorme sob a Vila do Poço. Jogue online ou offline.">
+<link rel="canonical" href="https://akalantosofgrimwell.com.br/">
+<meta property="og:title" content="Akalantos of Grimwell — Algo dorme sob o Poço">
+<meta property="og:description" content="Dois reinos rivais, combate isométrico tático e um mundo que não devia acordar. PC e Android.">
+<meta property="og:image" content="https://akalantosofgrimwell.com.br/img/og-akalantos.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Akalantos of Grimwell — o Portador da Lanterna diante do Poço de Grimwell">
+<meta property="og:url" content="https://akalantosofgrimwell.com.br/">
+<meta property="og:site_name" content="Akalantos of Grimwell">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#14121c">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Akalantos of Grimwell — Algo dorme sob o Poço">
+<meta name="twitter:description" content="Dois reinos rivais, combate isométrico tático e um mundo que não devia acordar. PC e Android.">
+<meta name="twitter:image" content="https://akalantosofgrimwell.com.br/img/og-akalantos.jpg">
+<meta name="theme-color" content="#0d0c14">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Alegreya:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=20261201c">
+<link rel="stylesheet" href="css/style.css?v=20261203a">
 <script>
   // tema antes do primeiro desenho (evita piscar)
   (function () {
@@ -52,9 +67,9 @@
   </div>
 
   <header class="topo" id="topo">
-    <a class="marca" href="#inicio" aria-label="MMORPG 3D — início">
-      <svg class="marca-icone" viewBox="0 0 32 32" aria-hidden="true"><use href="#ico-lua"/></svg>
-      <span>MMORPG <b>3D</b></span>
+    <a class="marca" href="#inicio" aria-label="Akalantos of Grimwell — início">
+      <svg class="marca-icone" viewBox="0 0 64 64" aria-hidden="true"><use href="#ico-marca"/></svg>
+      <span><b>Akalantos</b></span>
     </a>
     <nav class="menu" id="menu" aria-label="Seções">
       <a href="#despertar" data-i18n="nav.awakening">O Despertar</a>
@@ -90,12 +105,16 @@
 <!-- ===================== 1. HERO + STATUS AO VIVO INTEGRADO ===================== -->
 <section class="hero" id="inicio">
   <div class="hero-fundo" aria-hidden="true">
-    <img src="img/hero-portal.webp" alt="" fetchpriority="high" width="1376" height="768">
+    <picture>
+      <source media="(max-width: 760px)" srcset="img/hero-akalantos-mobile.webp">
+      <img src="img/hero-akalantos.webp" alt="" fetchpriority="high" width="1920" height="1080">
+    </picture>
   </div>
   <div class="hero-ceu" aria-hidden="true"><span class="hero-lua"></span></div>
   <div class="hero-vinheta" aria-hidden="true"></div>
   <canvas class="hero-brasas" id="hero-brasas" aria-hidden="true"></canvas>
   <div class="hero-txt">
+    <img class="hero-logo" src="img/logo-akalantos.webp" alt="Akalantos of Grimwell" width="800" height="209">
     <p class="sobretitulo" data-i18n="hero.kicker">MMORPG sombrio de ação · PC e Android · Playtest aberto</p>
     <h1 class="hero-titulo">
       <span data-i18n="hero.title1">Algo dorme</span>
@@ -451,6 +470,7 @@
       <div class="reinos-lados">
         <article class="reino reino-aurora" tabindex="0">
           <img src="img/capital-aurora.webp" alt="" loading="lazy" width="1280" height="720">
+          <img class="reino-brasao" src="img/brasao-aurora.webp" alt="" loading="lazy" width="512" height="512">
           <div class="reino-txt">
             <p class="reino-lema" data-i18n="kg.auroraTag">A superfície · a Coroa</p>
             <h3 data-i18n="kg.aurora">Coroa de Aurora</h3>
@@ -460,6 +480,7 @@
         </article>
         <article class="reino reino-nocturna" tabindex="0">
           <div class="lanternas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <img class="reino-brasao" src="img/brasao-nocturna.webp" alt="" loading="lazy" width="512" height="512">
           <div class="reino-txt">
             <p class="reino-lema" data-i18n="kg.noctTag">O subterrâneo · a Cidade Velada</p>
             <h3 data-i18n="kg.noct">Nocturna</h3>
@@ -708,7 +729,7 @@
 
 <footer class="rodape">
   <div class="caixa">
-    <p class="rodape-marca">MMORPG <b>3D</b> · Project-Games505</p>
+    <p class="rodape-marca"><b>Akalantos</b> of Grimwell · Project-Games505</p>
     <p data-i18n="ft.credits">Feito em Unity com servidor próprio. Assets de terceiros em domínio público (CC0): <a href="https://kaylousberg.itch.io/" rel="noopener">KayKit</a>, <a href="https://kenney.nl/" rel="noopener">Kenney</a>, <a href="https://ambientcg.com/" rel="noopener">ambientCG</a> e a música <i>Medieval: Harvest Season</i> (RandomMind).</p>
     <p class="rodape-pe"><span>© 2026 Project-Games505</span> · <span id="rodape-versao">v0.5.0</span> · <a href="#inicio" data-i18n="ft.top">Voltar ao topo</a> · <a href="press.html" data-i18n="ft.press">Press Kit</a> · <a href="privacidade.html" data-i18n="ft.privacy">Privacidade</a> · <a href="termos.html" data-i18n="ft.terms">Termos de uso</a> · <a href="excluir-conta.html" data-i18n="ft.delete">Excluir conta</a><span id="rodape-conta" hidden> · <a id="rodape-conta-link" href="#" rel="noopener" data-i18n="ft.account">Minha conta</a></span></p>
   </div>
@@ -717,6 +738,7 @@
 <!-- ===================== SVGs reaproveitados ===================== -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
+    <symbol id="ico-marca" viewBox="0 0 64 64"><path d="M12 36 A20 20 0 0 0 52 36 A16.2 14.5 0 0 1 12 36 Z" fill="currentColor"/><path d="M32 9 L46 43 L40.5 43 L32 21.5 L23.5 43 L18 43 Z" fill="currentColor"/><rect x="20" y="27.5" width="24" height="4.2" rx="1.2" fill="currentColor"/><rect x="30.8" y="31" width="2.4" height="4.5" fill="currentColor"/><path d="M32 35 C35 39 35.5 42.5 32 45 C28.5 42.5 29 39 32 35 Z" fill="#f0cf8a"/></symbol>
     <symbol id="ico-lua" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M21 22.5A9 9 0 0 1 13.5 7a9 9 0 1 0 7.5 15.5z" fill="currentColor"/></symbol>
     <symbol id="ico-cavaleiro" viewBox="0 0 64 64"><path d="M32 6l20 8v16c0 13-9 22-20 28C21 52 12 43 12 30V14z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 16v32M22 26h20" stroke="currentColor" stroke-width="3"/></symbol>
     <symbol id="ico-patrulheiro" viewBox="0 0 64 64"><path d="M18 8c20 6 20 42 0 48" fill="none" stroke="currentColor" stroke-width="3"/><path d="M18 8v48M14 32h40M46 26l8 6-8 6" fill="none" stroke="currentColor" stroke-width="3"/></symbol>
@@ -737,7 +759,7 @@
   </defs>
 </svg>
 
-<script src="js/i18n.js?v=20261201c"></script>
-<script src="js/main.js?v=20261201c"></script>
+<script src="js/i18n.js?v=20261203a"></script>
+<script src="js/main.js?v=20261203a"></script>
 </body>
 </html>
