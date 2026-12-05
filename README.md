@@ -20,7 +20,7 @@ Mudança de site vai por branch/PR do repo do jogo e entra no `dev` **antes** do
 | E-mail de contato | `config.json` | `contato.email` — vazio mostra "E-mail do jogo em breve" |
 | Discord | `config.json` | `contato.discord` — URL do convite; vazio mostra "em breve" |
 | Downloads | `config.json` | `downloads.windows` / `downloads.android`: `url`, `versao`, `tamanho` — sem `url` o botão fica "Em breve" (ou "Pedir acesso" quando há e-mail) |
-| Endereço público do AccountService (notícias e wiki do painel) | `config.json` | `api.url` — **https** do AccountService público (Caddy, ex.: `https://152-67-32-199.sslip.io`). Vazio: as Novidades vêm do `data/novidades.json` e a seção Wiki fica oculta. O AccountService precisa ter a origem do site em `Site:AllowedOrigins` (padrão já é `https://project-games505.github.io`) |
+| Endereço público do AccountService (notícias e wiki do painel) | `config.json` | `api.url` — **https** do AccountService público (Caddy, ex.: `https://152-67-32-199.sslip.io`). Vazio: as Novidades vêm do `data/novidades.json` e a seção Wiki fica oculta. O AccountService precisa ter a origem do site em `Site:AllowedOrigins` (padrão já tem `https://project-games505.github.io` e `https://akalantosofgrimwell.com.br`, com e sem `www`) |
 | Link "Minha conta" (menu e rodapé) | `config.json` | `conta.url` — **https** da área `/conta/` do AccountService público (ex.: `https://152-67-32-199.sslip.io/conta/`). Vazio: usa a mesma origem de `conta.exclusaoUrl` + `/conta/`; sem os dois, o link não aparece |
 | Formulário de exclusão de conta | `config.json` | `conta.exclusaoUrl` — endereço **https** público do `excluir-conta.html` servido pelo AccountService (ADR-50). Vazio: `excluir-conta.html` daqui mostra só o pedido por e-mail |
 
