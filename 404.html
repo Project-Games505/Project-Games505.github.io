@@ -3,22 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Caminho perdido — Akalantos of Grimwell</title>
+<title>Caminho perdido (404) — Akalantos of Grimwell</title>
+<meta name="robots" content="noindex, follow">
 <meta name="theme-color" content="#0d0c14">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <style>
-  body { margin: 0; min-height: 100svh; display: grid; place-items: center; background: #0d0c14; color: #e9e2d0;
-         font: 1.15rem/1.6 Georgia, serif; text-align: center; padding: 16px; }
-  h1 { font-weight: 700; letter-spacing: .05em; color: #c7a6ff; }
-  a { color: #f0cf8a; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100svh; display: grid; place-items: center;
+    background: radial-gradient(circle at 50% 25%, #1d1833 0%, #0d0c14 68%);
+    color: #ece5d4; font: 400 1.0625rem/1.6 Georgia, serif; text-align: center; padding: 24px;
+  }
+  main { max-width: 520px; width: 100%; }
+  .codigo {
+    display: inline-block; margin-bottom: 12px; padding: 4px 12px; border-radius: 999px;
+    border: 1px solid rgba(240, 207, 138, .35); color: #f0cf8a;
+    font: 700 .78rem/1.2 Georgia, serif; letter-spacing: .18em; text-transform: uppercase;
+  }
+  h1 { margin: 0 0 12px; font-size: clamp(1.65rem, 5vw, 2.3rem); line-height: 1.2; color: #f0cf8a; }
+  p { margin: 0 0 14px; color: #c7beae; }
+  .en { font-style: italic; color: #a79eb0; font-size: .95rem; }
+  .acoes { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 24px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 22px;
+    border-radius: 999px; text-decoration: none; font-weight: 700; letter-spacing: .04em;
+  }
+  .btn-ouro { background: linear-gradient(180deg, #f0cf8a, #c9973f); color: #24180a; }
+  .btn-fantasma { border: 1px solid rgba(240, 207, 138, .45); color: #f0cf8a; }
+  .btn:focus-visible { outline: 3px solid #9b6bff; outline-offset: 3px; }
 </style>
 </head>
 <body>
   <main>
+    <span class="codigo">Erro 404</span>
     <h1>Este caminho desce fundo demais.</h1>
-    <p>Nem a Lúmen enxerga aqui. <a href="/">Volte para a Vila do Poço</a>.</p>
-    <p lang="en"><i>This path goes too deep. <a href="/">Back to the Village of the Well</a>.</i></p>
+    <p>Nem a Lúmen enxerga aqui. A página que você procurou não existe ou mudou de lugar.</p>
+    <p class="en" lang="en">This path goes too deep — even Lúmen’s lantern cannot light it. The page you looked for does not exist.</p>
+    <div class="acoes">
+      <a class="btn btn-ouro" href="/">Voltar para a Vila do Poço</a>
+      <a class="btn btn-fantasma" href="/wiki.html">Abrir a Wiki</a>
+      <a class="btn btn-fantasma" href="/#baixar">Baixar o jogo</a>
+    </div>
   </main>
 </body>
 </html>

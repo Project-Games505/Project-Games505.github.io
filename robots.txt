@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://akalantosofgrimwell.com.br/sitemap.xml

@@ -128,3 +128,29 @@ cd site && python3 -m http.server 8765   # abrir http://localhost:8765
 No celular (sem hover) a lanterna do Cap. III vagueia sozinha, desce com a rolagem e vai até o dedo quando ele encosta ou arrasta;
 com mouse ela segue o ponteiro. Conferir desktop e celular, Luz/Sombra, PT/EN e "reduzir movimento" do sistema (desliga lanterna, tremor e
 animações).
+
+## SEO, Analytics (LGPD) e o que o Lucas ajusta depois
+
+Tudo já nasce estruturado (canonical, `hreflang` `pt-BR`/`en`/`x-default`, Open Graph + Twitter Card 1200×630, JSON-LD `VideoGame` + `Organization`, `robots.txt`, `sitemap.xml`, `site.webmanifest`, `404.html`), e **analytics nasce 100 % DESLIGADO** até um ID ser preenchido em `site/config.json`:
+
+| O que o Lucas ajusta depois | Onde mexer | Observação |
+|---|---|---|
+| Domínio canônico | `site/CNAME`, `site/config.json` (`seo.canonicalBase`), `site/index.html`, `site/robots.txt` + rodar `python tools/verificar-site.py --write-sitemap` | Hoje aponta para `https://akalantosofgrimwell.com.br` |
+| Google Search Console | `site/config.json` → `seo.googleSiteVerification` (ou meta `<meta name="google-site-verification">` no `<head>` / TXT no DNS) | Vazio = nada é injetado |
+| Analytics (Plausible recomendado ou GA4) | `site/config.json` → `analytics.provider` (`"plausible"` ou `"ga4"`), `plausibleDomain` ou `ga4MeasurementId` | **Recomendação: Plausible** (< 1 KB, sem cookies, pronto para LGPD). Enquanto vazio, **zero script externo, zero cookie e zero banner**; ao configurar, o banner PT/EN aparece com "Recusar" no mesmo peso de "Aceitar", respeitando Do-Not-Track/GPC. Prévia local do banner: `?consentPreview=1`. Eventos mínimos após aceite: `download_click` (`windows`/`android`), `lang_change` (`pt`/`en`), `vitrine_view`. |
+| Textos e imagens de divulgação | `site/index.html` (PT-BR), `site/js/i18n.js` (EN), `site/img/` (WebP ≤ 150 KiB) | Manter regra anti-spoiler e paridade PT/EN; rodar `python tools/verificar-site.py` |
+
+## Garantia de qualidade (QA web + mobile + Lighthouse)
+
+```bash
+# 1. Validação estática (spoiler, segurança, i18n, WebP <= 150 KiB, SEO, sitemap)
+python tools/verificar-site.py
+
+# 2. Validação estática + QA real em 6 viewports (360x640, 390x844, 412x915, 768x1024, 1280x720, 1920x1080) × PT/EN
+python tools/verificar-site.py --qa --qa-out Builds/divulgacao/site-qa-latest
+# (usa Node 20+ e Edge/Chrome headless via CDP, sem instalar dependências; em 127.0.0.1 a API remota é omitida salvo ?liveApi=1)
+
+# 3. Lighthouse mobile (alvo: Perf >= 90, A11y >= 95, SEO = 100, Best Practices >= 95)
+# Com o servidor local em site/ rodando (ex.: http://127.0.0.1:8765):
+npx lighthouse http://127.0.0.1:8765/ --preset=perf --only-categories=performance,accessibility,best-practices,seo --chrome-flags="--headless=new"
+```

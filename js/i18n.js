@@ -164,7 +164,12 @@
     'ct.lucas': 'networking, world, backend and interface', 'ct.dinho': 'combat, enemies, quests, economy and story',
 
     'ft.credits': 'Made in Unity with our own server. Third-party assets in the public domain (CC0): <a href="https://kaylousberg.itch.io/" rel="noopener">KayKit</a>, <a href="https://kenney.nl/" rel="noopener">Kenney</a>, <a href="https://ambientcg.com/" rel="noopener">ambientCG</a> and the track <i>Medieval: Harvest Season</i> (RandomMind).',
-    'ft.top': 'Back to top', 'ft.press': 'Press Kit', 'ft.delete': 'Delete account', 'ft.account': 'My account', 'ft.privacy': 'Privacy', 'ft.terms': 'Terms of use'
+    'ft.top': 'Back to top', 'ft.press': 'Press Kit', 'ft.delete': 'Delete account', 'ft.account': 'My account', 'ft.privacy': 'Privacy', 'ft.terms': 'Terms of use',
+    'consent.title': 'Anonymous visit analytics',
+    'consent.desc': 'May we record anonymous metrics (download clicks and language) to improve the site? No cookies or scripts load before your choice. <a href="privacidade.html">Privacy Policy</a>.',
+    'consent.decline': 'Decline',
+    'consent.accept': 'Accept',
+    'consent.manage': 'Privacy preferences'
   };
 
   var MSG = {
@@ -380,10 +385,18 @@
 
   var PT = {};
   var PT_ATTR = {};
+  var PT_META = { title: '', desc: '' };
+  var EN_META = {
+    title: 'Akalantos of Grimwell — Something sleeps beneath the Well',
+    desc: 'Akalantos of Grimwell: dark fantasy action MMORPG for PC and Android. Two rival kingdoms, tactical read-and-dodge combat and something sleeping beneath the Village of the Well. Play online or offline.'
+  };
   var lang = 'pt';
   var ouvintes = [];
 
   function colher() {
+    PT_META.title = document.title;
+    var md = document.querySelector('meta[name="description"]');
+    if (md) PT_META.desc = md.getAttribute('content') || '';
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
       var k = el.getAttribute('data-i18n');
       if (!(k in PT)) PT[k] = el.innerHTML;
@@ -396,9 +409,21 @@
     });
   }
 
-  function aplicar(novo) {
+  function atualizarMetaIdioma() {
+    var m = lang === 'en' ? EN_META : PT_META;
+    if (m.title) document.title = m.title;
+    var md = document.querySelector('meta[name="description"]');
+    if (md && m.desc) md.setAttribute('content', m.desc);
+    var ogt = document.querySelector('meta[property="og:title"]');
+    if (ogt && m.title) ogt.setAttribute('content', m.title);
+    var ogd = document.querySelector('meta[property="og:description"]');
+    if (ogd && m.desc) ogd.setAttribute('content', m.desc);
+  }
+
+  function aplicar(novo, manual) {
     lang = novo === 'en' ? 'en' : 'pt';
     document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
+    atualizarMetaIdioma();
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
       var k = el.getAttribute('data-i18n');
       var v = lang === 'en' ? EN[k] : PT[k];
@@ -415,10 +440,14 @@
       b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang));
     });
     try { localStorage.setItem('idioma', lang); } catch (e) {}
+    if (manual && window.AKAnalytics) window.AKAnalytics.track('lang_change', { lang: lang });
     ouvintes.forEach(function (fn) { fn(lang); });
   }
 
   function inicial() {
+    var q = window.location.search || '';
+    if (/[?&]lang=en\b/i.test(q)) return 'en';
+    if (/[?&]lang=pt\b/i.test(q)) return 'pt';
     try {
       var s = localStorage.getItem('idioma');
       if (s === 'pt' || s === 'en') return s;
@@ -435,13 +464,13 @@
     vitrineEn: function (id) { return VT_EN[id] || null; },
     enRevisado: EN_REVISADO,
     onChange: function (fn) { ouvintes.push(fn); },
-    set: aplicar,
+    set: function (novo) { aplicar(novo, true); },
     init: function () {
       colher();
       document.querySelectorAll('[data-lang]').forEach(function (b) {
-        b.addEventListener('click', function () { aplicar(b.getAttribute('data-lang')); });
+        b.addEventListener('click', function () { aplicar(b.getAttribute('data-lang'), true); });
       });
-      aplicar(inicial());
+      aplicar(inicial(), false);
     }
   };
 })();

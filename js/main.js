@@ -497,13 +497,43 @@
     });
     I18N.onChange(desenharConfig);
     configPronta = carregarJson('config.json').then(function (c) { estado.config = c; }, function () { estado.config = null; });
-    configPronta.then(desenharConfig);
+    configPronta.then(function () {
+      desenharConfig();
+      if (window.AKAnalytics) window.AKAnalytics.init(estado.config);
+    });
+    // Eventos mínimos de analytics (só disparam se configurado + consentido)
+    [['#dl-windows', 'windows'], ['#dl-android', 'android']].forEach(function (par) {
+      var a = $(par[0]);
+      if (!a) return;
+      a.addEventListener('click', function () {
+        if (a.getAttribute('aria-disabled') !== 'true' && window.AKAnalytics) {
+          window.AKAnalytics.track('download_click', { platform: par[1] });
+        }
+      });
+    });
+    var vit = $('#vitrine');
+    if (vit && 'IntersectionObserver' in window) {
+      var vitSent = false;
+      var ioVit = new IntersectionObserver(function (es) {
+        if (vitSent || !es[0] || !es[0].isIntersecting) return;
+        vitSent = true;
+        if (window.AKAnalytics) window.AKAnalytics.track('vitrine_view');
+        ioVit.disconnect();
+      }, { threshold: 0.25 });
+      ioVit.observe(vit);
+    }
   }
 
   /* ---------- API pública do AccountService ---------- */
   function apiUrl() {
     var u = estado.config && estado.config.api && estado.config.api.url;
-    return typeof u === 'string' && /^(https:\/\/|http:\/\/localhost(:\d+)?(\/|$))/.test(u) ? u.replace(/\/+$/, '') : '';
+    if (typeof u !== 'string' || !/^(https:\/\/|http:\/\/localhost(:\d+)?(\/|$))/.test(u)) return '';
+    // Em preview/QA local (127.0.0.1 / localhost), evita CORS contra a API de produção (a menos que ?liveApi=1 seja passado).
+    var h = window.location.hostname;
+    if ((h === '127.0.0.1' || h === 'localhost') && !/[?&]liveApi=1\b/.test(window.location.search) && u.indexOf('http://localhost') !== 0) {
+      return '';
+    }
+    return u.replace(/\/+$/, '');
   }
   function carregarApi(caminho) {
     return fetch(apiUrl() + caminho, { mode: 'cors', credentials: 'omit' }).then(function (r) {
