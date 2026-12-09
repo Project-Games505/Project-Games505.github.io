@@ -164,6 +164,10 @@
           "texto": "Cada região tem pontos do tier dela: quanto mais longe da vila, melhor o material e mais nível de Coleta ele pede."
         },
         {
+          "tipo": "p",
+          "texto": "A pedra de Minério de Cobre rende mais: cada colheita dá 2 ou 3 minérios (as outras pedras e as ervas dão 1). O cobre entra em toda forja de Grau 2 e 3, e os bichos de Grau 2 (nível 26 a 50) às vezes soltam 1 também, para quem caça longe da vila. Minerar continua sendo o jeito rápido."
+        },
+        {
           "tipo": "h",
           "texto": "Regras que valem para todo mundo"
         },
