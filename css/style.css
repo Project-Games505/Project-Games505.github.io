@@ -167,6 +167,8 @@ kbd {
 .marca { display: flex; align-items: center; gap: 9px; text-decoration: none; color: var(--texto); font: 500 1.02rem var(--serifa-titulo); letter-spacing: .08em; white-space: nowrap; flex: none; }
 .marca b { color: var(--destaque); }
 .marca-icone { width: 26px; height: 26px; color: var(--destaque); flex: none; }
+/* Logo compacta (A + lua + lanterna com a Lúmen, sem "OF GRIMWELL"): img/logo-akalantos-compacta.webp, 454x96 */
+.marca-logo { display: block; height: 30px; width: auto; flex: none; filter: drop-shadow(0 1px 3px rgba(0, 0, 0, .35)); }
 .menu { display: flex; align-items: center; gap: clamp(10px, 1.5vw, 20px); margin-inline: auto; }
 .menu a { color: var(--texto); text-decoration: none; font-size: .95rem; padding: 5px 2px; border-bottom: 2px solid transparent; white-space: nowrap; }
 .menu a:hover { border-color: var(--destaque); }
@@ -989,6 +991,7 @@ body::after {
   .hero-titulo { font-size: 1.48rem; }
   .hero-sub { font-size: .88rem; }
   .marca-icone { width: 22px; height: 22px; }
+  .marca-logo { height: 24px; }
   .marca span { font-size: .85rem; letter-spacing: .05em; }
   .btn-icone { padding: 0 9px; }
   .idioma button { padding: 0 8px; }
@@ -1170,6 +1173,7 @@ body::after {
   .press-page .topo { gap: 6px 10px; }
   .press-page .marca { gap: 7px; letter-spacing: .04em; }
   .press-page .marca-icone, .legal-page .marca-icone { width: 22px; height: 22px; }
+  .press-page .marca-logo, .legal-page .marca-logo { height: 24px; }
   .press-page .marca span { font-size: .84rem; }
   .legal-page .marca span { font-size: .88rem; }
   .press-page .btn-icone { height: 34px; padding: 0 9px; }

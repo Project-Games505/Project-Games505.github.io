@@ -1,4 +1,4 @@
-# Site do MMORPG 3D
+# Site do Akalantos of Grimwell
 
 Landing page pública (pt-BR e EN): status do servidor, história sem spoiler, reinos, classes, o que tem no jogo, tutoriais, ranking do playtest, novidades,
 o Despertar, downloads e contato. O plano que criou o site foi arquivado (15/11): resumo e decisões em
