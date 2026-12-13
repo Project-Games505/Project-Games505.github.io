@@ -22,15 +22,16 @@
     },
     "downloads": {
         "windows": {
-            "url": "https://github.com/Project-Games505/Project-Games505.github.io/releases/latest/download/mmorpg3d-windows.zip",
+            "url": "https://github.com/Project-Games505/Project-Games505.github.io/releases/latest/download/AkalantosOfGrimwell-Setup.exe",
+            "zipUrl": "https://github.com/Project-Games505/Project-Games505.github.io/releases/download/v0.5.0-913c39cb/AkalantosOfGrimwell-0.5.0-36-win64.zip",
             "versao": "v0.5.0",
-            "tamanho": "244 MB",
-            "data": "2026-12-09"
+            "tamanho": "245 MB",
+            "data": "2026-12-13"
         },
         "android": {
             "url": "https://152-67-32-199.sslip.io/downloads/akalantos-of-grimwell.apk",
             "versao": "v0.5.0",
-            "tamanho": "263 MB",
+            "tamanho": "276 MB",
             "data": "2026-12-13"
         }
     }

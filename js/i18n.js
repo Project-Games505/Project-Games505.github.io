@@ -154,6 +154,8 @@
     'fr.more': 'Read more in the wiki',
 
     'dl.kicker': 'Downloads', 'dl.title': 'Go down with your own light', 'dl.soon': 'Coming soon', 'dl.iosmeta': 'iPhone and iPad', 'dl.yours': 'Your system',
+    'dl.zipAlt': 'or download the .zip (no installer)',
+    'dl.security': '<b>Expected security prompt:</b> for now the Windows installer and the APK are not store-signed yet, so Windows (SmartScreen: <i>More info → Run anyway</i>) and Android (<i>install unknown apps</i>) may ask you to confirm. That is normal; only download from this site.',
     'dl.discordLead': 'Want to form a party, follow weekly updates or send feedback straight to the developers?',
     'dl.devTitle': 'Game in active development',
     'dl.note': 'This project is built by a small indie team and evolves constantly. Because of that, <b>bugs, server restarts, balance tweaks or unexpected hiccups may happen</b>. Offline mode works even without a connection — and if you spot anything odd, send it through the in-game <b>Feedback</b> button.',

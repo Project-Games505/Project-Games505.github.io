@@ -817,6 +817,10 @@ body::after {
 .dl-meta { color: var(--texto-suave); font-size: .95rem; margin-bottom: 14px; }
 .dl-recomendado { display: none; position: absolute; top: 16px; right: 16px; font-size: .74rem; letter-spacing: .1em; text-transform: uppercase; color: var(--destaque); font-weight: 700; }
 .download.recomendado .dl-recomendado { display: block; }
+.dl-alt { margin-top: 10px; font-size: .9rem; color: var(--texto-suave); text-decoration: underline; text-underline-offset: 3px; }
+.dl-alt:hover, .dl-alt:focus-visible { color: var(--destaque); }
+.dl-seguranca { margin: 18px 0 0; font-size: .92rem; line-height: 1.5; color: var(--texto-suave); }
+.dl-seguranca b { color: var(--texto); }
 
 .aviso-dev-caixa {
   padding: 18px 20px; border-radius: var(--raio);

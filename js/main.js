@@ -457,6 +457,12 @@
         var quando = info.data ? dataCurta(info.data) : '';
         var tam = info.tamanho ? ('~' + String(info.tamanho).replace(/^[~\s]+/, '')) : '';
         meta.textContent = base + (tam ? ' · ' + tam : '') + (quando ? ' · ' + m('released') + quando : '');
+        var alt = $('#dl-' + os + '-zip');
+        if (alt) {
+          var zip = typeof info.zipUrl === 'string' && /^https:\/\//.test(info.zipUrl) && info.zipUrl !== info.url ? info.zipUrl : '';
+          alt.hidden = !zip;
+          if (zip) { alt.href = zip; alt.setAttribute('download', ''); }
+        }
       } else {
         a.href = '#contato'; a.setAttribute('aria-disabled', 'true'); a.removeAttribute('download');
         a.textContent = emailValido(email) ? m('ask') : m('soon');
