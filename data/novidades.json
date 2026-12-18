@@ -1,6 +1,14 @@
 {
   "novidades": [
     {
+      "titulo": "Celular sem Vulkan volta a mostrar o mundo",
+      "resumo": "Em celulares mais simples, que rodam o jogo pelo OpenGL ES 3.0, o chão, o herói e as casas voltam a aparecer: antes o mundo ficava cinza"
+    },
+    {
+      "titulo": "Novo visual e movimentos para o herói",
+      "resumo": "O herói masculino ganha corpo novo com movimentação natural, animações próprias para todas as armas, personalização de cores na criação e r…"
+    },
+    {
       "titulo": "Logo nova, igual ao ícone",
       "resumo": "A logo do jogo agora tem o mesmo A, lua e lanterna acesa do ícone"
     },
@@ -23,14 +31,6 @@
     {
       "titulo": "Câmera do seu jeito: sensibilidade do giro, inverter e câmera clássica",
       "resumo": "Em Configurações → Controles agora dá pra ajustar a sensibilidade do giro da câmera (de 50% a 200%), inverter o giro ou ligar a câmera clás…"
-    },
-    {
-      "titulo": "Atualização do jogo com barra, sem sair do app",
-      "resumo": "Quando sai versão nova, o jogo baixa a atualização ali mesmo, com uma barra de progresso, e abre o instalador do Android para atualizar por…"
-    },
-    {
-      "titulo": "No PC, o jogo agora se instala e se atualiza sozinho",
-      "resumo": "No Windows, baixe o instalador no site e clique em Instalar: o jogo cria os atalhos e se atualiza sozinho toda vez que você abre"
     }
   ]
 }
