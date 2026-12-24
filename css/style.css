@@ -1225,3 +1225,5 @@ body::after {
 #btn-email[aria-disabled="true"] { display: none; }
 #inicio .hero-sub { text-wrap: balance; }
 #status { scroll-margin-top: 116px; }
+
+#inicio .sobretitulo { text-transform: none; letter-spacing: .07em; font-size: .85rem; }

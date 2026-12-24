@@ -10,7 +10,7 @@
         "A esquiva perfeita cancela animações no meio e carrega sua ultimate mais rápido"
       ],
       "onde": "Treine na Ilha do Mestre de Armas, no começo do jogo.",
-      "quando": "Desde o primeiro passo, no tutorial.",
+      "quando": "Ao chegar à ilha.",
       "nivel": 1,
       "foto": "heroi-retrato.webp",
       "fotoFalta": null,
@@ -68,7 +68,7 @@
         "No fim do tutorial você batiza o herói e ele vira o da sua conta"
       ],
       "onde": "É o fim do tutorial, na Ilha do Mestre de Armas: o primeiro passo do jogo.",
-      "quando": "Desde o início: é o fim do tutorial.",
+      "quando": "No fim do tutorial.",
       "nivel": 1,
       "foto": "retrato-guardiao-de-ossos.webp",
       "fotoFalta": null,
@@ -330,7 +330,7 @@
         "Aba Minhas para cancelar e retirar o que comprou ou vendeu"
       ],
       "onde": "Fale com o Escrivão do Mercado, ao lado de qualquer Teleportador.",
-      "quando": "Em qualquer hub com Teleportador, no modo online (conta gratuita).",
+      "quando": "Procure um Teleportador na cidade enquanto estiver online.",
       "nivel": 1,
       "foto": null,
       "fotoFalta": "tela do mercado aberta no Escrivão, com as ofertas listadas",
@@ -365,7 +365,7 @@
         "No Bosque: Clareira dos Ossos, Acampamento das Caçadoras e Túmulo das Corujas"
       ],
       "onde": "Procure as placas com nome e nível na entrada das regiões; o Varek, na Estepe, indica a Pedreira.",
-      "quando": "Cada placa de entrada mostra o nível da área: veja antes de entrar.",
+      "quando": "Confira o nível na placa de entrada.",
       "nivel": 1,
       "foto": "areas-de-caca.webp",
       "fotoFalta": null,
@@ -435,7 +435,7 @@
         "Bloquear tira a pessoa da lista e corta sussurro e pedido"
       ],
       "onde": "Toque num herói e escolha Adicionar amigo, ou abra Menu > Amigos.",
-      "quando": "No modo online (conta gratuita), em qualquer nível.",
+      "quando": "No modo online, em qualquer nível.",
       "nivel": 1,
       "foto": "vila-praca.webp",
       "fotoFalta": null,
@@ -546,7 +546,7 @@
     {
       "id": "crisol",
       "titulo": "O Crisol da Guardiã",
-      "gancho": "Ondas cada vez mais duras, atiradores cercando e um chefe no fim — veja até onde seu herói aguenta.",
+      "gancho": "Os atiradores cercam você a cada rodada. Guarde algumas poções para o chefe.",
       "topicos": [
         "Ondas crescentes com bandos, atiradores, elites e chefe",
         "Teste sua build, esquiva e combos táticos sem depender do mapa aberto",
@@ -776,7 +776,7 @@
           "itens": [
             "Sacerdote: concede bênçãos para o herói.",
             "Mestre de Armas: permite refazer seus pontos de atributos.",
-            "Tesoureiro: aceita doações de materiais ao esforço de guerra — rende reputação com Aurora.",
+            "Doe materiais ao Tesoureiro para ganhar reputação com Aurora.",
             "Intendente: vende sua casa na capital assim que você atingir a patente Honrado."
           ]
         },
@@ -853,7 +853,7 @@
           "itens": [
             "Guardiã das Chaves: concede bênçãos para o herói.",
             "Mestre de Armas: permite refazer seus pontos de atributos.",
-            "Tesoureiro: aceita doações de materiais ao esforço de guerra — rende reputação com Nocturna.",
+            "Doe materiais ao Tesoureiro para ganhar reputação com Nocturna.",
             "Intendente: vende sua casa na cidade subterrânea assim que você atingir a patente Honrado."
           ]
         },
@@ -1031,8 +1031,8 @@
         "Inimigo fora da luz some da tela e do radar",
         "A Lúmen presa ou libertada muda a luz que você carrega"
       ],
-      "onde": "A entrada é pela boca do poço; leve luz.",
-      "quando": "Pensado para os níveis 60 a 100.",
+      "onde": "Entre pelo poço da vila.",
+      "quando": "Níveis 60 a 100. Leve uma tocha na primeira descida.",
       "nivel": 60,
       "foto": "subterraneo.webp",
       "fotoFalta": null,
@@ -1190,7 +1190,7 @@
         "Bônus de primeira vitória do dia ao derrubar chefes"
       ],
       "onde": "Quadro de diárias, encomendas da Vila do Poço, contratos do reino e chefes de região.",
-      "quando": "Liberado em breve — ativação programada no calendário de novidades.",
+      "quando": "Ainda não abriu. Acompanhe as novidades do reino.",
       "nivel": 5,
       "foto": null,
       "fotoFalta": "quadro de encomendas e diárias na praça da Vila do Poço ao entardecer",
@@ -1221,7 +1221,7 @@
         "O comando /eventos mostra quanto falta para o próximo"
       ],
       "onde": "Na Vila do Poço e na estrada do Bosque, logo depois da paliçada.",
-      "quando": "Em horários que se repetem; o chat avisa quando começa e quando acaba.",
+      "quando": "O chat avisa quando o evento começa e termina.",
       "nivel": 5,
       "foto": "heroi-retrato.webp",
       "fotoFalta": null,
@@ -1283,7 +1283,7 @@
         "Rende Fragmentos por conta para trocar na Loja de Fragmentos"
       ],
       "onde": "Fale com Iara perto da Gruta das Raízes (cadeia \"O Chamado do Eco\") ou procure grupo pelo chat de expedição.",
-      "quando": "Oferta a partir do nível 22, recomendado nível 25 — abertura programada no calendário do servidor.",
+      "quando": "Quando abrir, você poderá aceitar a missão no nível 22. Para ir sozinho, vale esperar até o 25.",
       "nivel": 25,
       "foto": null,
       "fotoFalta": "grupo de heróis entrando na Expedição do Eco Raso com Iara próxima ao portal",
@@ -1317,14 +1317,14 @@
     {
       "id": "armas-unicas-e-estilhacos",
       "titulo": "Estilhaços e Armas Únicas",
-      "gancho": "Cada chefe derrubado aproxima você da sua Arma de Origem — e a sorte contra o azar nunca para de subir.",
+      "gancho": "A Arma de Origem não caiu? A chance aumenta a cada chefe derrotado.",
       "topicos": [
         "Cadeia determinística: junte Estilhaços para forjar Núcleos e sua Arma de Origem",
         "Armas Únicas raras que mudam o jeito de jogar da sua classe",
         "Garantia contra o azar: cada vitória sem drop aumenta sua chance até cair"
       ],
       "onde": "Chefes de região, elites de caça, Expedições e eventos em grupo.",
-      "quando": "Liberação programada no calendário do servidor (Semana 4).",
+      "quando": "A previsão é abrir na quarta semana do evento.",
       "nivel": 25,
       "foto": null,
       "fotoFalta": "feixe dourado de arma única caída no chão após a queda de um chefe",
@@ -1338,7 +1338,7 @@
         {
           "tipo": "ul",
           "itens": [
-            "Caminho constante (Estilhaços): derrotar chefes, elites e expedições rende Estilhaços semanais que viram Núcleos e forjam sua Arma de Origem — progresso real mesmo sem sorte no drop.",
+            "Caminho constante (Estilhaços): derrotar chefes, elites e expedições rende Estilhaços semanais que viram Núcleos e forjam sua Arma de Origem.",
             "Caminho da emoção (Armas Únicas): drops raros e cobiçados com identidade própria. Se a sorte demorar, a barra de garantia sobe a cada tentativa até assegurar sua recompensa."
           ]
         }
