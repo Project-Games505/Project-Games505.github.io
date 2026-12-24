@@ -144,6 +144,10 @@
       b.addEventListener('click', function () { escolher(b); });
       b.addEventListener('keydown', function (e) {
         var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if (lista.classList.contains('classes-abas')) {
+          if (e.key === 'ArrowDown') d = 1;
+          if (e.key === 'ArrowUp') d = -1;
+        }
         if (!d) return;
         var visiveis = botoes.filter(function (x) { return !x.hidden; });
         var idx = visiveis.indexOf(b);
@@ -207,16 +211,31 @@
     var d = m('classes')[estado.classe];
     $('#classe-nome').textContent = d[0];
     $('#classe-desc').textContent = d[1];
-    $('#classe-esquiva').textContent = d[2];
-    $('#classe-arma').textContent = d[3];
-    $('#classe-passiva').textContent = d[4];
-    $('#classe-subs').textContent = d[5] ? (m('subsPrefix') + d[5]) : '';
-    $('#classe-ico').setAttribute('href', '#ico-' + estado.classe);
+    var temDetalhes = Boolean(d[2]);
+    $('.classe-dados').hidden = !temDetalhes;
+    $('#classe-subs').hidden = !d[5];
+    if (temDetalhes) {
+      $('#classe-esquiva').textContent = d[2];
+      $('#classe-arma').textContent = d[3];
+      $('#classe-passiva').textContent = d[4];
+      $('#classe-subs').textContent = d[5] ? (m('subsPrefix') + d[5]) : '';
+      $('#classe-ico').setAttribute('href', '#ico-' + estado.classe);
+    }
     var painel = $('#classe-painel');
-    if (painel) painel.setAttribute('data-classe', estado.classe);
+    if (painel && painel.dataset.classe !== estado.classe) {
+      painel.dataset.classe = estado.classe;
+      $('#classe-retrato').src = 'img/grimwell/' + estado.classe + '.webp';
+    }
   }
   function iniciarClasses() {
-    abas($('.classes-abas'), function (b) { estado.classe = b.getAttribute('data-classe'); desenharClasse(); });
+    var abasClasses = $('.classes-abas');
+    var vertical = window.matchMedia('(min-width: 961px)');
+    function orientar() {
+      abasClasses.setAttribute('aria-orientation', vertical.matches ? 'vertical' : 'horizontal');
+    }
+    orientar();
+    vertical.addEventListener('change', orientar);
+    abas(abasClasses, function (b) { estado.classe = b.getAttribute('data-classe'); desenharClasse(); });
     I18N.onChange(desenharClasse);
     desenharClasse();
   }

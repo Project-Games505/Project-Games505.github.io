@@ -113,6 +113,10 @@
       var sel = b.getAttribute('data-sec') === id;
       b.setAttribute('aria-selected', String(sel));
       b.tabIndex = sel ? 0 : -1;
+      if (sel && b.parentElement.scrollWidth > b.parentElement.clientWidth) {
+        var nav = b.parentElement;
+        nav.scrollLeft += b.getBoundingClientRect().left - nav.getBoundingClientRect().left - 8;
+      }
     });
     if (atualizarHash && history.replaceState) history.replaceState(null, '', '#' + id);
   }

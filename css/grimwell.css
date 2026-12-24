@@ -1,0 +1,163 @@
+/* Identidade compartilhada pela página inicial e pela Wiki. */
+:root { --raio: 7px; --largura: 1220px; --serifa-titulo: Georgia, serif; }
+:root[data-modo="sombra"] {
+  --fundo: #101419;
+  --fundo-2: #151c21;
+  --cartao: #1b2329;
+  --borda: #404044;
+  --destaque: #e7c185;
+  --topo-fundo: #101419f5;
+  --aviso-fundo: #151c21;
+  --violeta-brilho: #8fd4cf;
+}
+.topo, .hero-acoes, .classes-abas, .wiki-nav { font-family: system-ui, sans-serif; }
+.menu a, .wiki-nav button, .classes-abas button { font-family: inherit; letter-spacing: normal; }
+.menu a { font-size: .9rem; }
+.menu a[href="wiki.html"] { color: var(--destaque); font-weight: bold; }
+.topo, #inicio, #jogo { border-bottom: 1px solid #b58d53; }
+#inicio { background: #0e1116; min-height: clamp(510px, 49vw, 86svh); }
+#inicio .hero-ceu { background: linear-gradient(90deg,#090e16a8,transparent 61%); }
+#inicio .hero-vinheta { background: linear-gradient(transparent 75%,#0e111694); }
+#inicio .hero-titulo {
+  font: bold clamp(3rem,6.2vw,6.7rem)/1 Georgia,serif;
+  color: #fff1d9;
+  letter-spacing: -.04em;
+  margin: .33em 0;
+  text-transform: none;
+}
+:root:lang(en) #inicio .hero-titulo { font-size: clamp(2.35rem,5.1vw,5.4rem); }
+#inicio .hero-titulo-2 { background: none; color: #e4bc7a; -webkit-text-fill-color: currentColor; }
+#inicio .sobretitulo {
+  display: inline-flex;
+  align-items: center;
+  gap: .65em;
+  font: 600 .74rem system-ui,sans-serif;
+  text-transform: uppercase;
+  border: 1px solid #bd9357;
+  border-radius: 2em;
+  padding: .45em 1em;
+  background: #32281cd9;
+  color: #f6dfb6;
+}
+#inicio .sobretitulo::before { content: ""; background: #efc272; width: .66em; height: .66em; border-radius: 50%; box-shadow: 0 0 9px #efc272; }
+#inicio .hero-sub { font: 400 clamp(1rem,1.6vw,1.45rem)/1.5 system-ui,sans-serif; }
+#inicio .hero-acoes { max-width: 510px; }
+#inicio .selo-status { flex-basis: 100%; justify-content: start; width: fit-content; padding-left: 0; }
+#inicio .btn { font: 600 1rem system-ui,sans-serif; text-transform: none; letter-spacing: normal; }
+#inicio .btn-ouro, .classes-abas button[aria-selected="true"], .wiki-nav button[aria-selected="true"] {
+  color: #21170b;
+  background: linear-gradient(120deg,#ba8946,#f6d896 48%,#c59551);
+  border: 1px solid #ecc680;
+  box-shadow: inset 0 0 0 3px #49321b,inset 0 0 0 4px #e1ba76;
+  border-radius: 6px;
+  text-shadow: none;
+}
+#inicio .btn-fantasma { color: #f4d295; background: #121318ce; border: 1px solid #d0a360; }
+#inicio .btn-fantasma::before { content: "▶"; font-size: .8em; }
+#inicio .btn:hover { filter: brightness(1.14); }
+
+/* Os retratos são ilustrações da classe selecionada. */
+#jogo .classes {
+  display: grid;
+  grid-template-columns: 19% minmax(0,1fr);
+  align-items: center;
+  background: radial-gradient(ellipse at 43% 48%,#38626566,transparent 50%),var(--cartao);
+  padding-inline: 3%;
+  margin: 0;
+}
+.classes-abas { flex-direction: column; border: 0; padding: 5px; }
+.classes-abas button { text-align: left; font-size: 1rem; border-bottom: 1px solid var(--borda); }
+.classes-abas button:hover { background-color: var(--fundo-2); }
+#jogo .classe-painel { grid-template-columns: 1fr 1fr; align-items: center; padding: 0; min-width: 0; }
+#jogo .classe-painel::before { display: none; }
+#classe-retrato {
+  width: 100%;
+  max-height: 510px;
+  height: auto;
+  object-fit: contain;
+  object-position: bottom;
+  align-self: end;
+  mask-image: linear-gradient(90deg,transparent,black 5%,black 95%,transparent);
+}
+#classe-nome { color: var(--destaque); font-size: 2rem; }
+#jogo .classe-subs { color: var(--texto-suave); }
+.classe-painel > div:last-child { padding-block: 22px; }
+#jogo .classe-dados { grid-template-columns: 1fr; }
+#jogo .classe-dados div { padding: 6px 12px; border-left: 2px solid var(--destaque); border-radius: 0; }
+.atlas { padding-block: clamp(40px,6vw,80px); }
+.atlas-grade { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; margin-top: 28px; }
+.atlas a {
+  display: grid;
+  isolation: isolate;
+  color: #ffebc7;
+  border: 1px solid #a6804b;
+  border-radius: var(--raio);
+  overflow: hidden;
+  text-decoration: none;
+}
+.atlas img, .atlas span { grid-area: 1/1; }
+.atlas img { width: 100%; height: auto; z-index: -1; transition: transform .4s; }
+.atlas span { align-self: end; padding: 50px 6% 6%; font: bold clamp(1.2rem,1.7vw,1.55rem) Georgia,serif; background: linear-gradient(transparent,#090d12fa); }
+.atlas span::after { content: " ↗"; color: #efc272; }
+@media (prefers-reduced-motion: no-preference) {
+  .atlas a:hover img { transform: scale(1.05); }
+}
+
+/* Ilustração por assunto sem interferir no índice de busca. */
+.wiki-page .wiki-busca { border-radius: 6px; border-color: #ae884f; }
+.wiki-nav button { border-radius: 5px; }
+.wiki-sec[data-sec] h1 {
+  display: flex;
+  align-items: end;
+  min-height: clamp(160px,18vw,255px);
+  padding: clamp(18px,3vw,36px);
+  background: linear-gradient(0deg,#090f16fa,transparent 90%), var(--capa,url(../img/grimwell/entrada-md.webp)) center 42% / cover;
+  border-bottom: 2px solid #bf965c;
+  border-radius: var(--raio) var(--raio) 0 0;
+  color: #fff1d6;
+  text-shadow: 0 2px 8px #000;
+  margin-bottom: 24px;
+  text-wrap: balance;
+}
+#sec-reinos, #sec-regioes { --capa: url(../img/grimwell/reinos.webp); }
+#sec-armas { --capa: url(../img/grimwell/espada.webp); }
+#sec-chefes { --capa: url(../img/grimwell/guardiao.webp); }
+#sec-chefes h1 { background-position: center 14%; }
+#sec-interface { --capa: url(../img/grimwell/cavaleiro.webp); }
+#sec-interface h1 { background-position: right 14%; background-size: cover, 45% auto; background-repeat: no-repeat; background-color: #24373a; }
+.wiki-card { border-top: 2px solid #957548; }
+@media (min-width: 981px) and (max-width: 1199px) {
+  .menu { gap: 8px; }
+  .menu a { font-size: .81rem; }
+  .topo .btn-tema-txt { display: none; }
+  .topo .marca-logo { height: 24px; }
+}
+@media (max-width: 980px) {
+  #menu:not(.aberto) { visibility: hidden; }
+  #menu.aberto { overflow-y: auto; max-height: calc(100svh - 110px); }
+}
+@media (max-width: 960px) {
+  #jogo .classes { display: block; }
+  .classes-abas { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+  .classes-abas button { text-align: center; padding: 12px 9px; }
+}
+@media (max-width: 760px) {
+  #inicio { min-height: auto; display: block; padding: 0; }
+  #inicio .hero-fundo { position: relative; height: clamp(240px,41svh,420px); }
+  #inicio .hero-fundo img { object-position: center 42%; mask-image: linear-gradient(black 76%,transparent); }
+  #inicio .hero-ceu, #inicio .hero-vinheta { display: none; }
+  #inicio .hero-txt { text-align: left; margin-top: -24px; }
+  #inicio .hero-titulo { font-size: clamp(2.5rem,11vw,4.2rem); }
+  :root:lang(en) #inicio .hero-titulo { font-size: clamp(1.85rem,9vw,4rem); }
+  #inicio .hero-sub { margin: 0; font-size: .98rem; }
+  #inicio .hero-acoes { display: grid; grid-template-columns: 1fr; margin-top: 16px; }
+  #inicio .selo-status { justify-self: center; }
+  .atlas-grade { grid-template-columns: 1fr; }
+  .atlas span { font-size: 1.4rem; }
+}
+@media (max-width: 620px) {
+  .classes-abas button { flex: 1 1 30%; }
+  #jogo .classe-painel { grid-template-columns: 1fr; gap: 0; }
+  #classe-retrato { max-height: 310px; }
+  .classe-painel > div:last-child { border-top: 1px solid var(--borda); padding: 16px 8px; }
+}

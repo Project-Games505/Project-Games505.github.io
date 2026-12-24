@@ -13,16 +13,20 @@
     'dev.min': 'Minimize notice',
     'dev.expand': 'Expand notice',
 
-    'nav.awakening': 'The Awakening', 'nav.vitrine': 'World Guide', 'nav.game': 'Combat',
+    'nav.awakening': 'The Awakening', 'nav.vitrine': 'World Guide', 'nav.game': 'Classes',
     'nav.story': 'Story', 'nav.community': 'Community', 'nav.wiki': 'Wiki', 'nav.contact': 'Contact',
     'nav.account': 'My account', 'nav.download': 'Download', 'nav.open': 'Open menu',
     'nav.ranking': 'Leaderboard', 'nav.tutorials': 'First steps',
     'theme.label': 'Switch between Light and Shadow', 'theme.dark': 'Shadow', 'theme.light': 'Light',
 
-    'hero.kicker': 'MMORPG for PC and Android · iOS planned',
-    'hero.title1': 'Who sings', 'hero.title2': 'below the Well?',
-    'hero.sub': 'Every night, skeletons march out of camp. Get close enough and you can hear the lullaby that keeps them in step.',
-    'hero.cta': 'Download the game', 'hero.trailer': 'Watch the trailer',
+    'atlas.title': 'Explore Grimwell',
+    'atlas.chefes': 'Face the bosses',
+    'atlas.armas': 'Weapons and forging',
+    'atlas.reinos': 'Aurora and Nocturna',
+    'hero.kicker': 'Open playtest',
+    'hero.title1': 'Something sleeps', 'hero.title2': 'beneath the Well.',
+    'hero.sub': 'Action MMORPG for PC and Android',
+    'hero.cta': 'Play free', 'hero.trailer': 'Watch the trailer',
 
     'pil.kicker': 'Well Village · First expedition',
     'pil.title': 'Before you descend',
@@ -46,7 +50,7 @@
     'aw.p': 'Every so often, what sleeps stirs. The whole server is warned. Skeletons across the world rise stronger. And the heroes go down together.',
     'aw.f1': 'Tremor', 'aw.f1p': 'the warning spreads across the world', 'aw.f2': 'Awakening', 'aw.f2p': 'the bones obey',
     'aw.f3': 'The fight', 'aw.f3p': 'everyone in the same arena', 'aw.f4p': 'only those who went down know',
-    'aw.next': 'Next Awakening: to be announced.', 'aw.cap': 'The Awakening trailer (10 s) · starts at a soft volume.',
+    'aw.next': 'Next Awakening: to be announced.', 'aw.cap': 'Illustrated teaser · 16 s. The water in the well trembles. In the cavern, the Bone Guardian opens its eyes.',
 
     'vt.kicker': 'World Guide', 'vt.title': 'What’s already in the game',
     'vt.lead': 'Where to go, what level you need, who to talk to and the full step-by-step guide for every place. Features still in progress are marked “coming soon”.',
@@ -55,16 +59,17 @@
     'vt.f.dungeons': 'Dungeons & Bosses', 'vt.f.social': 'Crafts & Social', 'vt.f.soon': 'Coming soon', 'vt.f.all': 'Show all',
     'gm.close': 'Close guide',
 
-    'gp.kicker': 'Combat & Progression', 'gp.title': 'Fighting styles and the hero’s journey',
-    'gp.lead': 'Isometric action combat: three-hit combos, perfect dodges, weapon mastery and server-validated hits. Any hero can equip weapons by meeting vocation, level and attribute requirements.',
-    'jc.title': 'Class progression revamp', 'jc.badge': 'In development · partially live',
-    'jc.lead': 'Today all 5 classes are already playable with their own dodge and passive. Under the new progression being built, every hero will grow into their class while playing:',
+    'gp.kicker': 'Combat & Progression', 'gp.title': 'Choose your fighting style',
+    'gp.lead': 'All six classes are under review. We’re still refining weapon attacks, dodges and class abilities.',
+    'jc.title': 'Class progression revamp', 'jc.badge': 'Proposed progression',
+    'jc.lead': 'The idea is to try weapons before choosing a class and later a specialization. Levels and requirements may change.',
     'jc.s1n': 'Lv. 1–10', 'jc.s1t': 'Apprentice', 'jc.s1p': 'Start without a fixed class and try out starter weapons on the island and early maps.',
     'jc.s2n': 'Lv. 10', 'jc.s2t': 'Class Choice', 'jc.s2p': 'Talk to the Weapon Master in the Well Village to unlock vocation, dodge, passive and skill tree.',
     'jc.s3n': 'Lv. 50', 'jc.s3t': 'Subclass', 'jc.s3p': 'Beat the Level 50 Trial and pick 1 of 2 specializations that change real combat rules.',
 
-    'cls.knight': 'Knight', 'cls.ranger': 'Ranger', 'cls.mage': 'Mage', 'cls.barb': 'Barbarian', 'cls.rogue': 'Rogue',
-    'cls.dodge': 'Dodge', 'cls.weapon': 'Vocation', 'cls.passive': 'Passive',
+    'cls.knight': 'Knight', 'cls.ranger': 'Archer', 'cls.mage': 'Mage', 'cls.barb': 'Barbarian', 'cls.rogue': 'Rogue',
+    'cls.bard': 'Bard', 'cls.concept': 'Class concept',
+    'cls.dodge': 'Dodge', 'cls.weapon': 'Weapons', 'cls.passive': 'Passive',
     'world.title': 'Explore the open world', 'world.aria': 'World views',
     'world.tabMap': 'Fogged map', 'world.tabGallery': 'Regions & Gallery',
     'ft.world': '12 regions', 'ft.worldP': 'Fields, desert, frost, ash, volcano, swamps, necropolis… from level 1 to 100, and heroes go up to 500.',
@@ -202,13 +207,14 @@
       email: 'Escrever para ', emailSubject: 'Contato pelo site, Akalantos of Grimwell',
       next: 'Próximo Despertar: ', nextNone: 'Próximo Despertar: a anunciar.',
       lightOn: 'Apagar a lanterna', lightOff: 'Acender a lanterna (mostrar tudo)',
-      subsPrefix: 'Subclasses previstas (Nv. 50): ',
+      subsPrefix: 'Subclasses em estudo: ',
       classes: {
-        cavaleiro: ['Cavaleiro', 'Aço e escudo. Encara de perto, aguenta a pancada e segura a linha do grupo.', 'Rolamento', 'Espada e Escudo', 'Guarda: −10% de dano recebido de frente', 'Bastião · Vingador'],
-        patrulheiro: ['Patrulheiro', 'Arco e paciência. Acerta de longe e não deixa o bicho chegar perto.', 'Salto / Avanço', 'Arco e Besta', 'Olho de Águia: +15% de alcance à distância', 'Atirador · Batedor'],
-        mago: ['Mago', 'Cajado e vontade. Dano mágico à distância, pouca vida. Cada feitiço tem seu preço.', 'Piscar (teleporte)', 'Cajado e Grimório', 'Mente Afiada: habilidades recarregam 10% mais rápido', 'Elementalista · Necromante'],
-        barbaro: ['Bárbaro', 'Corpo a corpo pesado. Quanto menos vida, mais dano: o Bárbaro fica perigoso quando está quase caindo.', 'Arrancada (invulnerável por um instante)', 'Machado (2 mãos)', 'Fúria de Sangue: até +25% de dano conforme a vida cai', 'Berserker · Senhor da Guerra'],
-        ladino: ['Ladino', 'Dano alto num alvo só e muita mobilidade. Some na sombra e reaparece pelas costas.', 'Passo nas Sombras', 'Adaga', 'Pelas Costas: +30% de chance de crítico pelas costas', 'Assassino · Envenenador']
+        cavaleiro: ['Cavaleiro', 'Aço e escudo. Encara de perto, aguenta a pancada e segura a linha do grupo.', 'Rolamento', 'Espada e Escudo', 'Guarda: reduz o dano frontal', 'Bastião · Vingador'],
+        patrulheiro: ['Arqueiro', 'Arco e paciência. Acerta de longe e não deixa o bicho chegar perto.', 'Salto / Avanço', 'Arco e Besta', 'Olho de Águia: amplia o alcance dos disparos', 'Atirador · Batedor'],
+        mago: ['Mago', 'Cajado e vontade. Dano mágico à distância, pouca vida. Cada feitiço tem seu preço.', 'Salto Arcano (teleporte)', 'Cajado e Grimório', 'Mente Afiada: acelera a recarga das habilidades', 'Elementalista · Necromante'],
+        barbaro: ['Bárbaro', 'Corpo a corpo pesado. Quanto menos vida, mais dano: o Bárbaro fica perigoso quando está quase caindo.', 'Arrancada (invulnerável por um instante)', 'Machado (2 mãos)', 'Fúria de Sangue: aumenta o dano conforme a vida cai', 'Berserker · Senhor da Guerra'],
+        ladino: ['Ladino', 'Dano alto num alvo só e muita mobilidade. Some na sombra e reaparece pelas costas.', 'Passo nas Sombras', 'Adaga', 'Pelas Costas: aumenta a chance de crítico ao atacar por trás', 'Assassino · Envenenador'],
+        bardo: ['Bardo', 'O Bardo ainda não está disponível no jogo. Com alaúde e flauta, poderia inspirar aliados e interromper ataques. A ideia é aprender novas canções explorando ruínas e vencendo chefes.']
       }
     },
     en: {
@@ -239,13 +245,14 @@
       email: 'Write to ', emailSubject: 'Contact from the website, Akalantos of Grimwell',
       next: 'Next Awakening: ', nextNone: 'Next Awakening: to be announced.',
       lightOn: 'Put out the lantern', lightOff: 'Light the lantern (show everything)',
-      subsPrefix: 'Planned subclasses (Lv. 50): ',
+      subsPrefix: 'Proposed subclasses: ',
       classes: {
-        cavaleiro: ['Knight', 'Steel and shield. Fights up close, takes the beating and holds the party’s line.', 'Roll', 'Sword & Shield', 'Guard: −10% damage taken from the front', 'Bastion · Avenger'],
-        patrulheiro: ['Ranger', 'Bow and patience. Strikes from afar and never lets the beast get close.', 'Leap / Dash', 'Bow & Crossbow', 'Eagle Eye: +15% ranged reach', 'Marksman · Scout'],
-        mago: ['Mage', 'Staff and will. Ranged magic damage, little health and every spell has its price.', 'Blink (teleport)', 'Staff & Grimoire', 'Sharp Mind: abilities recharge 10% faster', 'Elementalist · Necromancer'],
-        barbaro: ['Barbarian', 'Heavy melee. The less health, the more damage: a Barbarian is most dangerous when almost down.', 'Rush (invulnerable for an instant)', 'Greataxe', 'Blood Fury: up to +25% damage as health drops', 'Berserker · Warlord'],
-        ladino: ['Rogue', 'High single-target damage and lots of mobility. Vanishes into shadow and reappears behind you.', 'Shadow Step', 'Dagger', 'Backstab: +30% critical chance from behind', 'Assassin · Poisoner']
+        cavaleiro: ['Knight', 'Steel and shield. Fights up close, takes the beating and holds the party’s line.', 'Roll', 'Sword & Shield', 'Guard: reduces incoming frontal damage', 'Bastion · Avenger'],
+        patrulheiro: ['Archer', 'Bow and patience. Strikes from afar and never lets the beast get close.', 'Leap / Dash', 'Bow & Crossbow', 'Eagle Eye: extends attack range', 'Marksman · Scout'],
+        mago: ['Mage', 'Staff and will. Ranged magic damage, little health and every spell has its price.', 'Arcane Leap (teleport)', 'Staff & Grimoire', 'Sharp Mind: shortens ability cooldowns', 'Elementalist · Necromancer'],
+        barbaro: ['Barbarian', 'Heavy melee. The less health, the more damage: a Barbarian is most dangerous when almost down.', 'Rush (invulnerable for an instant)', 'Greataxe', 'Blood Fury: increases damage as health drops', 'Berserker · Warlord'],
+        ladino: ['Rogue', 'High single-target damage and lots of mobility. Vanishes into shadow and reappears behind you.', 'Shadow Step', 'Dagger', 'Backstab: increases critical chance from behind', 'Assassin · Poisoner'],
+        bardo: ['Bard', 'The Bard is not playable yet. With lute and flute, the Bard could inspire allies and interrupt attacks. The idea is to learn new songs by exploring ruins and defeating bosses.']
       }
     }
   };
@@ -389,7 +396,7 @@
   var PT_ATTR = {};
   var PT_META = { title: '', desc: '' };
   var EN_META = {
-    title: 'Akalantos of Grimwell | Who sings below the Well?',
+    title: 'Akalantos of Grimwell | Something sleeps beneath the Well.',
     desc: 'Skeletons march to a lullaby in Well Village. Follow their footsteps alone or with friends in this action MMORPG for PC and Android.'
   };
   var lang = 'pt';

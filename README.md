@@ -116,8 +116,7 @@ do tom dela (luz ou sombra), sem quebrar a alternância.
 
 ## Imagens
 
-Em `img/`, já reduzidas (WebP ≤ 150 KB, trailer MP4 ≈ 1,4 MB). Saíram de `docs/screenshots/` e de
-`Assets/Resources/Menu/TrailerDespertar.mp4`. `hero-vila.webp` é a captura da vila recortada sem a HUD.
+Em `img/`, já reduzidas (WebP ≤ 150 KB, teaser MP4 ≈ 4 MB). O teaser ilustrado do site tem 16 s, H.264/AAC, 1600 × 900, 24 fps, legendas PT/EN e pôster extraído aos 9,5 s. Usa as artes da vila e do Guardião de Ossos. A ondulação da água sugere o tremor sem revelar a criatura do Poço. O vídeo do menu do Unity permanece separado. `hero-vila.webp` é a captura da vila recortada sem a HUD.
 
 ## Testar local
 
