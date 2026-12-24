@@ -1,6 +1,18 @@
 {
   "novidades": [
     {
+      "titulo": "Criar conta no celular ficou mais fácil",
+      "resumo": "O teclado não cobre mais o campo em que você está escrevendo: a janela sobe na medida certa em todas as telas com texto, como entrar, criar…"
+    },
+    {
+      "titulo": "Os avisos no celular falam do seu herói",
+      "resumo": "Os avisos do Android agora dizem o nome e o nível do seu herói, e há dois novos: versão nova do jogo e o próximo passo do herói"
+    },
+    {
+      "titulo": "O teste de desempenho também conta onde você estava",
+      "resumo": "Se você aceitar enviar o Testar desempenho, vão junto o lugar no mapa e o que havia por perto, para a equipe achar os pontos pesados"
+    },
+    {
       "titulo": "Você decide se o teste de desempenho ajuda o jogo",
       "resumo": "No fim do Testar desempenho (Menu › Avançado), jogando online, o jogo pergunta se você quer enviar o resultado para ajudar no desenvolvimen…"
     },
@@ -19,18 +31,6 @@
     {
       "titulo": "A mochila mostra o herói com as cores que você escolheu",
       "resumo": "O boneco da mochila e o da trilha de recompensas agora têm a pele, o cabelo, os olhos e a roupa da criação do herói"
-    },
-    {
-      "titulo": "A Prova do Mestre abre a escolha da classe",
-      "resumo": "No nível 10, fale com o Mestre de Armas na Vila do Poço: vença 8 inimigos na Estrada dos Salteadores, ali ao lado, e volte para escolher um…"
-    },
-    {
-      "titulo": "A roupa de Noviço aparece no seu herói",
-      "resumo": "Vista o Chapéu, o Manto, os Punhos ou os Sapatos de Noviço e veja a peça no corpo do herói, no mundo e na mochila"
-    },
-    {
-      "titulo": "O convite para conversar é do morador mais perto",
-      "resumo": "Com dois moradores lado a lado, o convite \"Falar com\" e a tecla E agora vão para quem está mais perto de você, como o Escrivão do Mercado e…"
     }
   ]
 }
