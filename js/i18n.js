@@ -7,8 +7,8 @@
     'skip': 'Skip to content',
     'dev.aria': 'Development notice',
     'dev.badge': 'In development',
-    'dev.banner': 'The game is in active development — bugs, balance tweaks and unexpected maintenance may happen.',
-    'dev.more': 'Learn more',
+    'dev.banner': 'The world is in testing. Found a bug?',
+    'dev.more': 'Report it',
     'dev.close': 'Dismiss notice',
     'dev.min': 'Minimize notice',
     'dev.expand': 'Expand notice',
@@ -19,19 +19,19 @@
     'nav.ranking': 'Leaderboard', 'nav.tutorials': 'First steps',
     'theme.label': 'Switch between Light and Shadow', 'theme.dark': 'Shadow', 'theme.light': 'Light',
 
-    'hero.kicker': 'Dark fantasy action MMORPG · PC and Android · Open Playtest',
-    'hero.title1': 'Something sleeps', 'hero.title2': 'beneath the Well.',
-    'hero.sub': 'Tactical read-and-dodge combat, real death stakes softened by Blessings, living city economies and two rival kingdoms. Play online or offline — the start is in the Village of the Well, the rest only by playing.',
+    'hero.kicker': 'Action MMORPG · PC and Android',
+    'hero.title1': 'Who sings', 'hero.title2': 'below the Well?',
+    'hero.sub': 'At night, skeletons march to a lullaby. Take your lantern and follow their footsteps, alone or with friends.',
     'hero.cta': 'Download the game', 'hero.trailer': 'Watch the trailer',
 
-    'pil.kicker': 'Why this world feels different',
-    'pil.title': 'Three pillars, no crutches',
-    'pil.p1t': 'Read-and-dodge tactical combat',
-    'pil.p1p': 'Every strike has a tell and rhythm. Watch your footing, dodge at the last instant, chain class combos and win through skill.',
-    'pil.p2t': 'Real stakes and chase drops',
-    'pil.p2p': 'Dying truly hurts, while Blessings cushion the risk when you push deeper. Forge, enchant and chase rare affixes that reshape your build.',
-    'pil.p3t': 'A living, persistent world',
-    'pil.p3p': 'City- and player-driven markets, gathering and crafts, party expeditions, guilds, Aurora vs. Nocturna allegiance and open PvP.',
+    'pil.kicker': 'Well Village · First expedition',
+    'pil.title': 'Before you descend',
+    'pil.p1t': 'Read the strike',
+    'pil.p1p': 'The Bone Guardian winds up for a spin. Step back or sneak in one last hit before you dodge?',
+    'pil.p2t': 'Weigh the risk',
+    'pil.p2p': 'Return to the village with your loot or press on to the next chest. Death costs experience. A Blessing softens the loss.',
+    'pil.p3t': 'Question the bards',
+    'pil.p3p': 'In Aurora, bards sing of slain dragons. The village books tell a different story. Seek out both versions.',
 
     'wknd.kicker': 'Server pulse',
     'wknd.title': 'This week in the world',
@@ -39,8 +39,8 @@
 
     'status.loading': 'Asking the server…', 'status.title': 'State of the realm', 'status.server': 'Server',
     'status.players': 'Heroes online', 'status.version': 'Version', 'status.offline': 'Offline mode',
-    'status.offlineOk': 'Open, no account needed',
-    'status.note': 'Open development build: the online server is free to play with an account, and offline mode works with no account.',
+    'status.offlineOk': 'Available',
+    'status.note': 'Offline progress stays on this device.',
 
     'aw.kicker': 'Server event · Trailer', 'aw.title': 'The Awakening', 'aw.tremor': 'The ground trembles beneath the Village of the Well.',
     'aw.p': 'Every so often, what sleeps stirs. The whole server is warned. Skeletons across the world rise stronger. And the heroes go down together.',
@@ -125,7 +125,7 @@
     'kg.oath': 'At level 20 you swear to one of them at the Steppe Camp. You can switch only once — and switching has a name: <b>betrayal</b>.',
 
     'com.kicker': 'Community & Guides', 'com.title': 'Adventurer’s Hub', 'com.aria': 'Adventurer Hub sections',
-    'rk.lead': 'The strongest heroes on the server, by level. Same leaderboard as in the game, without the team’s test accounts.',
+    'rk.lead': 'Server heroes ranked by level.',
     'rk.hero': 'Hero', 'rk.class': 'Class', 'rk.level': 'Level',
     'nv.kicker': 'News', 'nv.lead': 'News from the team and the latest changes to the game (written in Portuguese).',
     'wk.kicker': 'Wiki', 'wk.lead': 'What the taverns tell about this world (written in Portuguese). Tap a chapter to read it.',
@@ -153,17 +153,17 @@
     'fl.label': 'Leaderboard and download', 'fl.title': 'Top 5', 'fl.more': 'See the full leaderboard', 'fl.join': 'Join the top 100 →',
     'fr.more': 'Read more in the wiki',
 
-    'dl.kicker': 'Downloads', 'dl.title': 'Go down with your own light', 'dl.soon': 'Coming soon', 'dl.iosmeta': 'iPhone and iPad', 'dl.yours': 'Your system',
+    'dl.kicker': 'Downloads', 'dl.title': 'Choose your platform', 'dl.soon': 'Coming soon', 'dl.iosmeta': 'iPhone and iPad', 'dl.yours': 'Your system',
     'dl.zipAlt': 'or download the .zip (no installer)',
     'dl.security': '<b>Expected security prompt:</b> for now the Windows installer and the APK are not store-signed yet, so Windows (SmartScreen: <i>More info → Run anyway</i>) and Android (<i>install unknown apps</i>) may ask you to confirm. That is normal; only download from this site.',
     'dl.discordLead': 'Want to form a party, follow weekly updates or send feedback straight to the developers?',
-    'dl.devTitle': 'Game in active development',
-    'dl.note': 'This project is built by a small indie team and evolves constantly. Because of that, <b>bugs, server restarts, balance tweaks or unexpected hiccups may happen</b>. Offline mode works even without a connection — and if you spot anything odd, send it through the in-game <b>Feedback</b> button.',
+    'dl.devTitle': 'During the open playtest',
+    'dl.note': 'The server may restart during updates. Report issues with the in-game <b>Feedback</b> button.',
 
-    'ct.title': 'Send a raven',
-    'ct.lead': 'A question, a bug, an idea or just want to tell us what you thought of the story? Write to us — or use the Feedback button inside the game.',
+    'ct.title': 'Meet the team',
+    'ct.lead': 'What happened on your first visit to Well Village? Share your story or send a suggestion.',
     'ct.soon': 'Game e-mail coming soon', 'ct.discord': 'Discord community: coming soon.', 'ct.discordBtn': 'Join Discord',
-    'ct.lucas': 'networking, world, backend and interface', 'ct.dinho': 'combat, enemies, quests, economy and story',
+    'ct.lucas': 'Developer', 'ct.dinho': 'Developer',
 
     'ft.credits': 'Made in Unity with our own server. Third-party assets in the public domain (CC0): <a href="https://kaylousberg.itch.io/" rel="noopener">KayKit</a>, <a href="https://kenney.nl/" rel="noopener">Kenney</a>, <a href="https://ambientcg.com/" rel="noopener">ambientCG</a> and the track <i>Medieval: Harvest Season</i> (RandomMind).',
     'ft.top': 'Back to top', 'ft.press': 'Press Kit', 'ft.delete': 'Delete account', 'ft.account': 'My account', 'ft.privacy': 'Privacy', 'ft.terms': 'Terms of use',
@@ -389,8 +389,8 @@
   var PT_ATTR = {};
   var PT_META = { title: '', desc: '' };
   var EN_META = {
-    title: 'Akalantos of Grimwell — Something sleeps beneath the Well',
-    desc: 'Akalantos of Grimwell: dark fantasy action MMORPG for PC and Android. Two rival kingdoms, tactical read-and-dodge combat and something sleeping beneath the Village of the Well. Play online or offline.'
+    title: 'Akalantos of Grimwell — Who sings below the Well?',
+    desc: 'Skeletons march to a lullaby in Well Village. Follow their footsteps alone or with friends in this action MMORPG for PC and Android.'
   };
   var lang = 'pt';
   var ouvintes = [];

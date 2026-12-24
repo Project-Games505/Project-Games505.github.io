@@ -937,6 +937,7 @@
   var FRAG_MARCOS = [0.15, 0.30, 0.45, 0.60, 0.75, 0.90];
   var FRAG_WIKI = ['a-idade-das-asas', 'a-idade-das-asas', 'a-idade-das-asas', 'a-vila-do-poco', 'os-reinos', 'o-despertar'];
   function iniciarFragmentos() {
+    var downloads = document.getElementById("baixar");
     var barra = $('#fragmentos-barra'), aviso = $('#fragmento-aviso');
     if (!barra) return;
     var lidos = [];
@@ -966,6 +967,11 @@
       pendente = false;
       var alto = document.documentElement.scrollHeight - window.innerHeight;
       if (alto <= 0) return;
+      // Deixe as ações de download e contato livres durante a navegação.
+      if (downloads && downloads.getBoundingClientRect().top < innerHeight * 0.55) {
+        aviso.hidden = true;
+        return;
+      }
       var feito = window.scrollY / alto;
       for (var i = 0; i < total; i++) {
         if (feito >= FRAG_MARCOS[i] && lidos.indexOf(i) < 0) {
