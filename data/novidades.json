@@ -1,36 +1,36 @@
 {
   "novidades": [
     {
-      "titulo": "Celular sem Vulkan volta a mostrar o mundo",
-      "resumo": "Em celulares mais simples, que rodam o jogo pelo OpenGL ES 3.0, o chão, o herói e as casas voltam a aparecer: antes o mundo ficava cinza"
+      "titulo": "A roupa de Noviço aparece no seu herói",
+      "resumo": "Vista o Chapéu, o Manto, os Punhos ou os Sapatos de Noviço e veja a peça no corpo do herói, no mundo e na mochila"
     },
     {
-      "titulo": "Novo visual e movimentos para o herói",
-      "resumo": "O herói masculino ganha corpo novo com movimentação natural, animações próprias para todas as armas, personalização de cores na criação e r…"
+      "titulo": "Informações do servidor chegam certas no meio da partida",
+      "resumo": "Corrigido um erro que podia embaralhar as informações do servidor durante a partida, por exemplo logo depois de derrotar um inimigo"
     },
     {
-      "titulo": "Logo nova, igual ao ícone",
-      "resumo": "A logo do jogo agora tem o mesmo A, lua e lanterna acesa do ícone"
+      "titulo": "O jogo no Windows fecha sem erro",
+      "resumo": "Fechar o jogo no Windows não termina mais em queda para quem abre pelo launcher"
     },
     {
-      "titulo": "Ícone novo no celular, com a Lúmen acesa na lanterna",
-      "resumo": "Novo ícone do Akalantos: o A dourado sobre a lua, com a Lúmen acesa na lanterna, e o nome agora cabe inteiro na gaveta do Android (\"Akalant…"
+      "titulo": "Mar da ilha do tutorial sem quadrados no celular",
+      "resumo": "O mar da ilha do tutorial não aparece mais quebrado em quadrados no Android"
     },
     {
-      "titulo": "O jogo com o nome dele nos downloads e a versão na tela de entrar",
-      "resumo": "Os arquivos que você baixa agora se chamam Akalantos of Grimwell e trazem a versão no nome, e a tela de entrar mostra no canto qual versão…"
+      "titulo": "Golpes do machado com mais peso",
+      "resumo": "Os três golpes do machado agora giram a arma num arco largo, com as duas mãos no cabo e a lâmina longe do rosto"
     },
     {
-      "titulo": "Câmera livre nas masmorras e capitais: a parede da frente some",
-      "resumo": "Agora dá pra girar a câmera também nas masmorras e nas capitais: a parede, o muro ou o prop que ficar entre a câmera e o seu herói some enq…"
+      "titulo": "Troca de classe no Mestre de Armas",
+      "resumo": "A confirmação da troca agora explica que o Mestre desconta o preço em ouro e devolve os pontos de atributo para redistribuição"
     },
     {
-      "titulo": "Jogo em inglês sem português no meio: HUD, mapa, alvo e Crisol",
-      "resumo": "Com o idioma em inglês, o painel de atributos, os efeitos ativos, o painel do alvo, o mapa com o Bestiário, o Crisol da Guardiã, a recompen…"
+      "titulo": "Comparação de equipamentos na mochila",
+      "resumo": "A mochila agora avisa quando duas peças têm os mesmos bônus de atributos"
     },
     {
-      "titulo": "Câmera do seu jeito: sensibilidade do giro, inverter e câmera clássica",
-      "resumo": "Em Configurações → Controles agora dá pra ajustar a sensibilidade do giro da câmera (de 50% a 200%), inverter o giro ou ligar a câmera clás…"
+      "titulo": "Herói com os pés no chão e as mãos na arma",
+      "resumo": "O herói pisa firme parado, andando e lutando, e segura o cajado e o machado com as duas mãos na guarda"
     }
   ]
 }

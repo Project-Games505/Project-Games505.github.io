@@ -23,16 +23,16 @@
     "downloads": {
         "windows": {
             "url": "https://github.com/Project-Games505/Project-Games505.github.io/releases/latest/download/AkalantosOfGrimwell-Setup.exe",
-            "zipUrl": "https://github.com/Project-Games505/Project-Games505.github.io/releases/download/v0.5.0-1b40c35a/AkalantosOfGrimwell-0.5.0-38-win64.zip",
+            "zipUrl": "https://github.com/Project-Games505/Project-Games505.github.io/releases/download/v0.5.0-ab59ec50/AkalantosOfGrimwell-0.5.0-39-win64.zip",
             "versao": "v0.5.0",
-            "tamanho": "251 MB",
-            "data": "2026-12-17"
+            "tamanho": "260 MB",
+            "data": "2026-12-24"
         },
         "android": {
             "url": "https://152-67-32-199.sslip.io/downloads/akalantos-of-grimwell.apk",
             "versao": "v0.5.0",
-            "tamanho": "280 MB",
-            "data": "2026-12-17"
+            "tamanho": "289 MB",
+            "data": "2026-12-24"
         }
     }
 }
