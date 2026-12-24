@@ -1,36 +1,36 @@
 {
   "novidades": [
     {
+      "titulo": "Você decide se o teste de desempenho ajuda o jogo",
+      "resumo": "No fim do Testar desempenho (Menu › Avançado), jogando online, o jogo pergunta se você quer enviar o resultado para ajudar no desenvolvimen…"
+    },
+    {
+      "titulo": "O Guardião de Ossos agora luta de verdade",
+      "resumo": "O chefe da ilha inicial ficou mais perto do seu nível (nível 3) e bem mais resistente: ficar parado batendo não basta mais, é preciso esqui…"
+    },
+    {
+      "titulo": "Todo herói novo começa sem classe e escolhe no nível 10",
+      "resumo": "Ao criar um herói você escolhe só o corpo e as cores: ele nasce Aprendiz, experimenta as armas iniciais e, no nível 10, escolhe a classe de…"
+    },
+    {
+      "titulo": "A barra de recurso combina com a sua classe desde o começo",
+      "resumo": "Mago, Patrulheiro, Ladino e Aprendiz não veem mais a barra de Fúria enquanto estão sem arma: a barra aparece quando você equipa uma, já com…"
+    },
+    {
+      "titulo": "A mochila mostra o herói com as cores que você escolheu",
+      "resumo": "O boneco da mochila e o da trilha de recompensas agora têm a pele, o cabelo, os olhos e a roupa da criação do herói"
+    },
+    {
+      "titulo": "A Prova do Mestre abre a escolha da classe",
+      "resumo": "No nível 10, fale com o Mestre de Armas na Vila do Poço: vença 8 inimigos na Estrada dos Salteadores, ali ao lado, e volte para escolher um…"
+    },
+    {
       "titulo": "A roupa de Noviço aparece no seu herói",
       "resumo": "Vista o Chapéu, o Manto, os Punhos ou os Sapatos de Noviço e veja a peça no corpo do herói, no mundo e na mochila"
     },
     {
-      "titulo": "Informações do servidor chegam certas no meio da partida",
-      "resumo": "Corrigido um erro que podia embaralhar as informações do servidor durante a partida, por exemplo logo depois de derrotar um inimigo"
-    },
-    {
-      "titulo": "O jogo no Windows fecha sem erro",
-      "resumo": "Fechar o jogo no Windows não termina mais em queda para quem abre pelo launcher"
-    },
-    {
-      "titulo": "Mar da ilha do tutorial sem quadrados no celular",
-      "resumo": "O mar da ilha do tutorial não aparece mais quebrado em quadrados no Android"
-    },
-    {
-      "titulo": "Golpes do machado com mais peso",
-      "resumo": "Os três golpes do machado agora giram a arma num arco largo, com as duas mãos no cabo e a lâmina longe do rosto"
-    },
-    {
-      "titulo": "Troca de classe no Mestre de Armas",
-      "resumo": "A confirmação da troca agora explica que o Mestre desconta o preço em ouro e devolve os pontos de atributo para redistribuição"
-    },
-    {
-      "titulo": "Comparação de equipamentos na mochila",
-      "resumo": "A mochila agora avisa quando duas peças têm os mesmos bônus de atributos"
-    },
-    {
-      "titulo": "Herói com os pés no chão e as mãos na arma",
-      "resumo": "O herói pisa firme parado, andando e lutando, e segura o cajado e o machado com as duas mãos na guarda"
+      "titulo": "O convite para conversar é do morador mais perto",
+      "resumo": "Com dois moradores lado a lado, o convite \"Falar com\" e a tecla E agora vão para quem está mais perto de você, como o Escrivão do Mercado e…"
     }
   ]
 }
