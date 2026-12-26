@@ -1,6 +1,18 @@
 {
   "novidades": [
     {
+      "titulo": "A atualização começa sozinha",
+      "resumo": "Abriu o jogo no celular e tem atualização obrigatória? Ela já começa a baixar, com a barrinha, e abre o instalador no fim"
+    },
+    {
+      "titulo": "O herói da mochila não some mais",
+      "resumo": "O herói que aparece dentro da mochila fica inteiro e com a luz certa mesmo depois do teste de desempenho ou de mudar os efeitos"
+    },
+    {
+      "titulo": "Mais frases prontas, e o chat não corta mais mensagens",
+      "resumo": "São 21 frases prontas para chamar grupo, combinar o combate, pedir cura e responder, no idioma de quem lê"
+    },
+    {
       "titulo": "O grupo entra na mesma Gruta, e dá para marcar lugares no mapa",
       "resumo": "Quando duas pessoas do grupo passam pelo portal da Gruta quase juntas, as duas caem na mesma Gruta, com os mesmos monstros e o mesmo chefe"
     },
@@ -19,18 +31,6 @@
     {
       "titulo": "Um mundo novo em volta de Grimwell",
       "resumo": "O mundo foi redesenhado: um rio desce das montanhas até o sul, há mar a leste, pontes, estradas ligando as cidades e florestas fechadas"
-    },
-    {
-      "titulo": "Uma gota abre o jogo, e o som começa mais baixo",
-      "resumo": "Uma gota cai na água do Poço e revela o nome do jogo a cada abertura"
-    },
-    {
-      "titulo": "Números mais fáceis de ler na tela de jogo",
-      "resumo": "Os números ficaram todos da mesma altura, a barra da Ultimate ganhou espaço para o valor aparecer inteiro e o aviso de equipamento atrasado…"
-    },
-    {
-      "titulo": "Uma tela para conhecer as habilidades",
-      "resumo": "Veja o que cada arma e cada classe faz antes de escolher: nome, descrição, recarga e o que falta para abrir"
     }
   ]
 }
