@@ -1,36 +1,36 @@
 {
   "novidades": [
     {
+      "titulo": "Combate mais vivo: cada habilidade com seu golpe",
+      "resumo": "Cada habilidade ganhou golpe e efeito próprios, e a arma agora encosta no inimigo na hora em que o dano aparece"
+    },
+    {
+      "titulo": "O Campo dos Enterrados sai de baixo d'água",
+      "resumo": "O Campo dos Enterrados e os outros vales em volta da Vila do Poço voltam a ser secos: os monstros, a placa e a luta não ficam mais debaixo d'água"
+    },
+    {
+      "titulo": "Acertos na Vila do Poço",
+      "resumo": "O Mercador da Caravana não para mais dentro do rio: agora ele espera na beira da estrada do Bosque, logo depois da ponte"
+    },
+    {
+      "titulo": "O Ladino ganha movimentos próprios",
+      "resumo": "Quem usa adaga corre, fica em guarda e luta com movimentos novos, com a adaga bem encaixada nas duas mãos"
+    },
+    {
+      "titulo": "O jogo fica mais leve no celular",
+      "resumo": "O radar não procura mais monstros no mapa inteiro duas vezes por segundo, o que dava pequenas travadas no celular"
+    },
+    {
+      "titulo": "A mochila avisa quando tem algo melhor",
+      "resumo": "O botão da mochila ganha um sinal verde com uma seta quando há nela uma arma ou peça melhor que a equipada e que você já pode usar"
+    },
+    {
       "titulo": "A atualização começa sozinha",
       "resumo": "Abriu o jogo no celular e tem atualização obrigatória? Ela já começa a baixar, com a barrinha, e abre o instalador no fim"
     },
     {
       "titulo": "O herói da mochila não some mais",
       "resumo": "O herói que aparece dentro da mochila fica inteiro e com a luz certa mesmo depois do teste de desempenho ou de mudar os efeitos"
-    },
-    {
-      "titulo": "Mais frases prontas, e o chat não corta mais mensagens",
-      "resumo": "São 21 frases prontas para chamar grupo, combinar o combate, pedir cura e responder, no idioma de quem lê"
-    },
-    {
-      "titulo": "O grupo entra na mesma Gruta, e dá para marcar lugares no mapa",
-      "resumo": "Quando duas pessoas do grupo passam pelo portal da Gruta quase juntas, as duas caem na mesma Gruta, com os mesmos monstros e o mesmo chefe"
-    },
-    {
-      "titulo": "O jogo explica por que a habilidade não saiu",
-      "resumo": "Quando a Emboscada ou a Execução não acha alvo, o motivo aparece no aviso do topo da tela, e não mais em cima do herói"
-    },
-    {
-      "titulo": "Tocar dentro da janela não fecha mais ela",
-      "resumo": "Na tela Habilidades, nos Talentos, nas confirmações de Sim ou Não e nos cartões da forja, tocar num texto ou num espaço vazio fechava a jan…"
-    },
-    {
-      "titulo": "Chat mais seguro para menores",
-      "resumo": "Quem tem menos de 18 anos conversa pelas frases prontas, que agora funcionam também no grupo e no sussurro entre amigos"
-    },
-    {
-      "titulo": "Um mundo novo em volta de Grimwell",
-      "resumo": "O mundo foi redesenhado: um rio desce das montanhas até o sul, há mar a leste, pontes, estradas ligando as cidades e florestas fechadas"
     }
   ]
 }
