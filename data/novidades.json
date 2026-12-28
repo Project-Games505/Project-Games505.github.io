@@ -1,36 +1,36 @@
 {
   "novidades": [
     {
-      "titulo": "Sua conexão com o jogo agora é criptografada",
-      "resumo": "O chat, os sussurros e tudo o que o jogo troca com o servidor vão protegidos: ninguém no mesmo Wi-Fi consegue ler nem alterar"
+      "titulo": "Toque no objetivo e o herói vai sozinho",
+      "resumo": "Toque no texto do objetivo, onde aparece \"Seguir\", e o herói anda até lá"
     },
     {
-      "titulo": "Combate mais vivo: cada habilidade com seu golpe",
-      "resumo": "Cada habilidade ganhou golpe e efeito próprios, e a arma agora encosta no inimigo na hora em que o dano aparece"
+      "titulo": "Até três missões na tela, cada uma com a sua cor",
+      "resumo": "Fixe até três missões no diário"
     },
     {
-      "titulo": "O Campo dos Enterrados sai de baixo d'água",
-      "resumo": "O Campo dos Enterrados e os outros vales em volta da Vila do Poço voltam a ser secos: os monstros, a placa e a luta não ficam mais debaixo…"
+      "titulo": "Seu equipamento está atrasado? Agora o jogo explica",
+      "resumo": "A tela de morte avisa quando seu equipamento está muito abaixo do seu nível, e entrar numa região acima dele também"
     },
     {
-      "titulo": "Acertos na Vila do Poço",
-      "resumo": "O Mercador da Caravana não para mais dentro do rio: agora ele espera na beira da estrada do Bosque, logo depois da ponte"
+      "titulo": "A Vila do Poço ganhou vida",
+      "resumo": "Moradores passeiam e conversam, a Sentinela faz ronda, a lavadeira e a estalajadeira trabalham, e um ferreiro bate na bigorna"
     },
     {
-      "titulo": "O Ladino ganha movimentos próprios",
-      "resumo": "Quem usa adaga corre, fica em guarda e luta com movimentos novos, com a adaga bem encaixada nas duas mãos"
+      "titulo": "O mercado mostra o que você está comprando",
+      "resumo": "O mercado ganhou busca, filtros e páginas, e cada peça mostra ícone, nível, raridade e atributos"
     },
     {
-      "titulo": "O jogo fica mais leve no celular",
-      "resumo": "O radar não procura mais monstros no mapa inteiro duas vezes por segundo, o que dava pequenas travadas no celular"
+      "titulo": "Golpe especial: sua próxima habilidade sai mais forte",
+      "resumo": "Encheu a barra dourada? A próxima habilidade que você usar sai com o dobro da força e área maior, e se o golpe errar a carga volta"
     },
     {
-      "titulo": "A mochila avisa quando tem algo melhor",
-      "resumo": "O botão da mochila ganha um sinal verde com uma seta quando há nela uma arma ou peça melhor que a equipada e que você já pode usar"
+      "titulo": "Veja o que derrubou você",
+      "resumo": "A tela de reviver mostra quem deu o golpe final, o tipo do ataque, o dano, quanto a vida passou de zero e os golpes anteriores"
     },
     {
-      "titulo": "A atualização começa sozinha",
-      "resumo": "Abriu o jogo no celular e tem atualização obrigatória? Ela já começa a baixar, com a barrinha, e abre o instalador no fim"
+      "titulo": "Radar da vila com ícones",
+      "resumo": "Loja, bancada, mercado, baú e Mestre de Armas têm cada um o seu ícone no radar e no mapa"
     }
   ]
 }
