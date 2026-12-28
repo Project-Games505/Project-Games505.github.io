@@ -767,7 +767,7 @@
   }
 
   /* ---------- Ranking ---------- */
-  var CLASSES_RK = ['cavaleiro', 'patrulheiro', 'mago', 'barbaro', 'ladino'];
+  var CLASSES_RK = ['cavaleiro', 'patrulheiro', 'mago', 'barbaro', 'ladino', null, 'bardo']; // 5 = Aprendiz, sem classe
   function desenharRanking() {
     var corpo = $('#rk-corpo'), tabela = $('#rk-tabela'), vazio = $('#rk-vazio'), nota = $('#rk-nota'), podio = $('#rk-podio');
     if (!corpo) return;

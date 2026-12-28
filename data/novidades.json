@@ -1,6 +1,14 @@
 {
   "novidades": [
     {
+      "titulo": "Chegou o Bardo, que luta com música",
+      "resumo": "Nova classe: escolha o Bardo no Mestre de Armas a partir do nível 10 e lute de alaúde, sozinho ou fortalecendo o grupo"
+    },
+    {
+      "titulo": "O Guardião do tutorial não trava mais",
+      "resumo": "O portão fecha quando a luta começa e reabre se você cair ou vencer"
+    },
+    {
       "titulo": "Toque no objetivo e o herói vai sozinho",
       "resumo": "Toque no texto do objetivo, onde aparece \"Seguir\", e o herói anda até lá"
     },
@@ -23,14 +31,6 @@
     {
       "titulo": "Golpe especial: sua próxima habilidade sai mais forte",
       "resumo": "Encheu a barra dourada? A próxima habilidade que você usar sai com o dobro da força e área maior, e se o golpe errar a carga volta"
-    },
-    {
-      "titulo": "Veja o que derrubou você",
-      "resumo": "A tela de reviver mostra quem deu o golpe final, o tipo do ataque, o dano, quanto a vida passou de zero e os golpes anteriores"
-    },
-    {
-      "titulo": "Radar da vila com ícones",
-      "resumo": "Loja, bancada, mercado, baú e Mestre de Armas têm cada um o seu ícone no radar e no mapa"
     }
   ]
 }

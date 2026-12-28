@@ -214,7 +214,7 @@
         mago: ['Mago', 'Cajado e vontade. Dano mágico à distância, pouca vida. Cada feitiço tem seu preço.', 'Salto Arcano (teleporte)', 'Cajado e Grimório', 'Mente Afiada: acelera a recarga das habilidades', 'Elementalista · Necromante'],
         barbaro: ['Bárbaro', 'Corpo a corpo pesado. Quanto menos vida, mais dano: o Bárbaro fica perigoso quando está quase caindo.', 'Arrancada (invulnerável por um instante)', 'Machado (2 mãos)', 'Fúria de Sangue: aumenta o dano conforme a vida cai', 'Berserker · Senhor da Guerra'],
         ladino: ['Ladino', 'Dano alto num alvo só e muita mobilidade. Some na sombra e reaparece pelas costas.', 'Passo nas Sombras', 'Adaga', 'Pelas Costas: aumenta a chance de crítico ao atacar por trás', 'Assassino · Envenenador'],
-        bardo: ['Bardo', 'O Bardo ainda não está disponível no jogo. Com alaúde e flauta, poderia inspirar aliados e interromper ataques. A ideia é aprender novas canções explorando ruínas e vencendo chefes.']
+        bardo: ['Bardo', 'Luta com música. Fortalece quem está por perto e corta o golpe que o inimigo está preparando. As habilidades de maestria 7 e 10 chegam depois.', 'Giro de Palco', 'Alaúde', 'Improviso: reagir ao golpe do inimigo rende Inspiração']
       }
     },
     en: {
@@ -252,7 +252,7 @@
         mago: ['Mage', 'Staff and will. Ranged magic damage, little health and every spell has its price.', 'Arcane Leap (teleport)', 'Staff & Grimoire', 'Sharp Mind: shortens ability cooldowns', 'Elementalist · Necromancer'],
         barbaro: ['Barbarian', 'Heavy melee. The less health, the more damage: a Barbarian is most dangerous when almost down.', 'Rush (invulnerable for an instant)', 'Greataxe', 'Blood Fury: increases damage as health drops', 'Berserker · Warlord'],
         ladino: ['Rogue', 'High single-target damage and lots of mobility. Vanishes into shadow and reappears behind you.', 'Shadow Step', 'Dagger', 'Backstab: increases critical chance from behind', 'Assassin · Poisoner'],
-        bardo: ['Bard', 'The Bard is not playable yet. With lute and flute, the Bard could inspire allies and interrupt attacks. The idea is to learn new songs by exploring ruins and defeating bosses.']
+        bardo: ['Bard', 'Fights with music. Strengthens nearby allies and breaks the attack an enemy is winding up. The mastery 7 and 10 skills come later.', 'Stage Spin', 'Lute', 'Improvisation: reacting to an enemy attack grants Inspiration']
       }
     }
   };
