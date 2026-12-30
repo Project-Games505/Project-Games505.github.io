@@ -1,36 +1,36 @@
 {
   "novidades": [
     {
-      "titulo": "Postura nova com cada arma, e armaduras de Couro e Aço no corpo",
-      "resumo": "O herói ganhou postura própria com cada arma: parado, andando, correndo e em guarda"
+      "titulo": "Calça agora é uma peça só sua",
+      "resumo": "A calça virou um espaço próprio na mochila: dá para usar peito de ferro com calça de couro ou de tecido"
     },
     {
-      "titulo": "Chegou o Bardo, que luta com música",
-      "resumo": "Nova classe: escolha o Bardo no Mestre de Armas a partir do nível 10 e lute de alaúde, sozinho ou fortalecendo o grupo"
+      "titulo": "Seta da missão leva ao lugar certo",
+      "resumo": "A seta não manda mais para uma região bem acima do nível da missão quando o mesmo inimigo vive em dois lugares"
     },
     {
-      "titulo": "O Guardião do tutorial não trava mais",
-      "resumo": "O portão fecha quando a luta começa e reabre se você cair ou vencer"
+      "titulo": "Missão de vender e de encomenda não trava mais",
+      "resumo": "Os passos do Livro agora pedem para consultar um preço e conferir uma encomenda na loja, e fecham mesmo com a vila sem ouro ou a mochila vazia"
     },
     {
-      "titulo": "Toque no objetivo e o herói vai sozinho",
-      "resumo": "Toque no texto do objetivo, onde aparece \"Seguir\", e o herói anda até lá"
+      "titulo": "Seus heróis aparecem vestidos na tela de seleção",
+      "resumo": "Cada herói aparece na seleção com a armadura e a arma que está usando"
     },
     {
-      "titulo": "Até três missões na tela, cada uma com a sua cor",
-      "resumo": "Fixe até três missões no diário"
+      "titulo": "Atualização começa a baixar sozinha no Wi-Fi",
+      "resumo": "Ao abrir o jogo no Android com versão nova, o download começa sem precisar tocar"
     },
     {
-      "titulo": "Seu equipamento está atrasado? Agora o jogo explica",
-      "resumo": "A tela de morte avisa quando seu equipamento está muito abaixo do seu nível, e entrar numa região acima dele também"
+      "titulo": "Equipamento fraco não reduz mais o seu XP",
+      "resumo": "Todo XP chega inteiro, não importa o que você veste"
     },
     {
-      "titulo": "A Vila do Poço ganhou vida",
-      "resumo": "Moradores passeiam e conversam, a Sentinela faz ronda, a lavadeira e a estalajadeira trabalham, e um ferreiro bate na bigorna"
+      "titulo": "Entrar no jogo não mostra mais a mochila inteira como item ganho",
+      "resumo": "Ao entrar ou reconectar, a tela não enche mais de avisos \"+N item\" do que você já tinha"
     },
     {
-      "titulo": "O mercado mostra o que você está comprando",
-      "resumo": "O mercado ganhou busca, filtros e páginas, e cada peça mostra ícone, nível, raridade e atributos"
+      "titulo": "Os combos do Mago e o Escudo Arcano",
+      "resumo": "A Explosão Arcana agora reage com inimigos em chamas ou gelados, causando dano extra; em quem está em chamas, também atordoa"
     }
   ]
 }
