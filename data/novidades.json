@@ -1,6 +1,10 @@
 {
   "novidades": [
     {
+      "titulo": "Postura nova com cada arma, e armaduras de Couro e Aço no corpo",
+      "resumo": "O herói ganhou postura própria com cada arma: parado, andando, correndo e em guarda"
+    },
+    {
       "titulo": "Chegou o Bardo, que luta com música",
       "resumo": "Nova classe: escolha o Bardo no Mestre de Armas a partir do nível 10 e lute de alaúde, sozinho ou fortalecendo o grupo"
     },
@@ -27,10 +31,6 @@
     {
       "titulo": "O mercado mostra o que você está comprando",
       "resumo": "O mercado ganhou busca, filtros e páginas, e cada peça mostra ícone, nível, raridade e atributos"
-    },
-    {
-      "titulo": "Golpe especial: sua próxima habilidade sai mais forte",
-      "resumo": "Encheu a barra dourada? A próxima habilidade que você usar sai com o dobro da força e área maior, e se o golpe errar a carga volta"
     }
   ]
 }
